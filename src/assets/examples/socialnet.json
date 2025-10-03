@@ -1,0 +1,260 @@
+{
+  "network": {
+    "name": "socialnet.unet",
+    "netprops": [
+      {
+        "NetworkKnownAs": "SocialNetwork"
+      },
+      {
+        "NodeKnownAs": "Person"
+      },
+      {
+        "LinkKnownAs": "Link"
+      },
+      {
+        "version": "20220917 1200."
+      },
+      {
+        "template": "socialnet"
+      },
+      {
+        "networkFlow": ""
+      }
+    ],
+    "nodes": [
+      {
+        "name": "Albert",
+        "nprops": [
+          {
+            "Name": "Albert"
+          },
+          {
+            "hyperlink": "http://localhost/prof.png|Anchor"
+          }
+        ]
+      },
+      {
+        "name": "Ben",
+        "nprops": [
+          {
+            "Name": "Ben"
+          }
+        ]
+      },
+      {
+        "name": "Candice",
+        "nprops": [
+          {
+            "Name": "Candice"
+          }
+        ]
+      },
+      {
+        "name": "Dwight",
+        "nprops": [
+          {
+            "Name": "Dwight"
+          }
+        ]
+      },
+      {
+        "name": "Edward",
+        "nprops": [
+          {
+            "Name": "Edward"
+          }
+        ]
+      },
+      {
+        "name": "Florence",
+        "nprops": [
+          {
+            "Name": "Florence"
+          }
+        ]
+      },
+      {
+        "name": "George",
+        "nprops": [
+          {
+            "Name": "George"
+          }
+        ]
+      },
+      {
+        "name": "Helen",
+        "nprops": [
+          {
+            "Name": "Helen"
+          }
+        ]
+      },
+      {
+        "name": "Izzy",
+        "nprops": [
+          {
+            "Name": "Izzy"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "name": "Albert-Ben",
+        "leftnode": "Albert",
+        "rightnode": "Ben",
+        "lprops": [
+          {
+            "Name": "Albert-Ben"
+          },
+          {
+            "label": "Cooks for"
+          }
+        ]
+      },
+      {
+        "name": "Albert-Candice",
+        "leftnode": "Albert",
+        "rightnode": "Candice",
+        "lprops": [
+          {
+            "label": "Plays Cards with"
+          },
+          {
+            "Name": "Albert-Candice"
+          }
+        ]
+      },
+      {
+        "name": "Ben-Dwight",
+        "leftnode": "Ben",
+        "rightnode": "Dwight",
+        "lprops": [
+          {
+            "Name": "Ben-Dwight"
+          },
+          {
+            "label": "Swims with"
+          }
+        ]
+      },
+      {
+        "name": "Ben-Edward",
+        "leftnode": "Ben",
+        "rightnode": "Edward",
+        "lprops": [
+          {
+            "Name": "Ben-Edward"
+          },
+          {
+            "label": "Coaches"
+          }
+        ]
+      },
+      {
+        "name": "Candice-Florence",
+        "leftnode": "Candice",
+        "rightnode": "Florence",
+        "lprops": [
+          {
+            "label": "Likes"
+          },
+          {
+            "Name": "Candice-Florence"
+          }
+        ]
+      },
+      {
+        "name": "Candice-George",
+        "leftnode": "Candice",
+        "rightnode": "George",
+        "lprops": [
+          {
+            "Name": "Candice-George"
+          },
+          {
+            "label": "Sits by"
+          }
+        ]
+      },
+      {
+        "name": "Edward-Candice",
+        "leftnode": "Edward",
+        "rightnode": "Candice",
+        "lprops": [
+          {
+            "Name": "Edward-Candice"
+          },
+          {
+            "label": "Sits by"
+          }
+        ]
+      },
+      {
+        "name": "Edward-Helen",
+        "leftnode": "Edward",
+        "rightnode": "Helen",
+        "lprops": [
+          {
+            "Name": "Edward-Helen"
+          },
+          {
+            "label": "&#x1F525"
+          }
+        ]
+      },
+      {
+        "name": "Florence-Edward",
+        "leftnode": "Florence",
+        "rightnode": "Edward",
+        "lprops": [
+          {
+            "label": "Likes"
+          },
+          {
+            "Name": "Florence-Edward"
+          }
+        ]
+      },
+      {
+        "name": "Florence-Izzy",
+        "leftnode": "Florence",
+        "rightnode": "Izzy",
+        "lprops": [
+          {
+            "Name": "Florence-Izzy"
+          },
+          {
+            "label": "doesn't know"
+          }
+        ]
+      },
+      {
+        "name": "George-Izzy",
+        "leftnode": "George",
+        "rightnode": "Izzy",
+        "lprops": [
+          {
+            "Name": "George-Izzy"
+          },
+          {
+            "label": "&#x1F604"
+          }
+        ]
+      },
+      {
+        "name": "Izzy-Helen",
+        "leftnode": "Izzy",
+        "rightnode": "Helen",
+        "lprops": [
+          {
+            "Name": "Izzy-Helen"
+          },
+          {
+            "label": "Cooks for"
+          }
+        ]
+      }
+    ]
+  }
+}

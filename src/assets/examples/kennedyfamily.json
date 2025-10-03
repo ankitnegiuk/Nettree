@@ -1,0 +1,2854 @@
+{
+  "network": {
+    "name": "kennedy",
+    "netprops": [
+      {
+        "NetworkKnownAs": "Network"
+      },
+      {
+        "NodeKnownAs": "Node"
+      },
+      {
+        "LinkKnownAs": "Link"
+      },
+      {
+        "version": "20200820 1200."
+      },
+      {
+        "Place": "Holder"
+      },
+      {
+        "networkFlow": "Genealogy"
+      },
+      {
+        "lineSpec": "gedcomB"
+      }
+    ],
+    "nodes": [
+      {
+        "name": "Fam:CAVENDISH-KENNEDY",
+        "nprops": [
+          {
+            "Marriage": "6 MAY 1944|London"
+          },
+          {
+            "Name": "Fam:CAVENDISH-KENNEDY"
+          },
+          {
+            "xRef": "@F2@"
+          },
+          {
+            "Father": "William John Robert CAVENDISH"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Kathleen KENNEDY"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "William John Robert CAVENDISH",
+        "nprops": [
+          {
+            "Death": "10 SEP 1944|Belgium"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "William John Robert CAVENDISH"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I5@"
+          }
+        ]
+      },
+      {
+        "name": "Kathleen KENNEDY",
+        "nprops": [
+          {
+            "Death": "13 MAY 1948|France"
+          },
+          {
+            "Birth": "1920|Boston, MA"
+          },
+          {
+            "Name": "Kathleen KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I6@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:KENNEDY-FITZGERALD",
+        "nprops": [
+          {
+            "Marriage": "7 OCT 1914|Boston, MA"
+          },
+          {
+            "Name": "Fam:KENNEDY-FITZGERALD"
+          },
+          {
+            "xRef": "@F1@"
+          },
+          {
+            "Father": "Joseph Patrick KENNEDY"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Rose FITZGERALD"
+          }
+        ]
+      },
+      {
+        "name": "Joseph Patrick KENNEDY",
+        "nprops": [
+          {
+            "Birth": "6 SEP 1888|Boston, MA"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Burial": "null|Holyhood Cemetery, Brookline, MA "
+          },
+          {
+            "Name": "Joseph Patrick KENNEDY"
+          },
+          {
+            "Death": "18 NOV 1969|Hyannis Port, MA"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I1@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Rose FITZGERALD",
+        "nprops": [
+          {
+            "Death": "22 JAN 1995|Hyannis Port, MA "
+          },
+          {
+            "Burial": "25 JAN 1995|Holyhood Cemetery, Brookline, MA "
+          },
+          {
+            "Name": "Rose FITZGERALD"
+          },
+          {
+            "Birth": "22 JUL 1890|North End, Boston, MA"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I2@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Joseph Patrick KENNEDY",
+        "nprops": [
+          {
+            "Death": "2 AUG 1944|Suffolk, England"
+          },
+          {
+            "Birth": "JUL 1915|Boston, MA"
+          },
+          {
+            "Name": "Joseph Patrick KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I3@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "John Fitzgerald KENNEDY",
+        "nprops": [
+          {
+            "Death": "22 NOV 1963|Dallas, TX"
+          },
+          {
+            "Birth": "29 MAY 1917|Brookline, MA"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "John Fitzgerald KENNEDY"
+          },
+          {
+            "Burial": "25 NOV 1963|Arlington National, VA"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I52@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Rosemary KENNEDY",
+        "nprops": [
+          {
+            "Birth": "SEP 1918|Boston, MA"
+          },
+          {
+            "Name": "Rosemary KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I4@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Eunice Mary KENNEDY",
+        "nprops": [
+          {
+            "Birth": "JUL 1921|Boston, MA"
+          },
+          {
+            "Name": "Eunice Mary KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I8@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Patricia KENNEDY",
+        "nprops": [
+          {
+            "Birth": "6 MAY 1924|Boston, MA"
+          },
+          {
+            "Name": "Patricia KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I16@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Robert Francis KENNEDY",
+        "nprops": [
+          {
+            "Death": "6 JUN 1968|Los Angeles, CA"
+          },
+          {
+            "Birth": "20 NOV 1925|Boston, MA"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Robert Francis KENNEDY"
+          },
+          {
+            "Burial": "8 JUN 1968|Arlington National, VA"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I21@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Jean Ann KENNEDY",
+        "nprops": [
+          {
+            "Birth": "FEB 1928|Boston, MA"
+          },
+          {
+            "Name": "Jean Ann KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I35@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Edward Moore KENNEDY",
+        "nprops": [
+          {
+            "Birth": "22 FEB 1932|Brookline, MA"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Edward Moore KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I39@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Fam:SCHWARZENEGGER-SHRIVER",
+        "nprops": [
+          {
+            "Name": "Fam:SCHWARZENEGGER-SHRIVER"
+          },
+          {
+            "xRef": "@F4@"
+          },
+          {
+            "Father": "Arnold SCHWARZENEGGER"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Maria SHRIVER"
+          }
+        ]
+      },
+      {
+        "name": "Arnold SCHWARZENEGGER",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Arnold SCHWARZENEGGER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I10@"
+          }
+        ]
+      },
+      {
+        "name": "Maria SHRIVER",
+        "nprops": [
+          {
+            "Name": "Maria SHRIVER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I11@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:SHRIVER-KENNEDY",
+        "nprops": [
+          {
+            "Name": "Fam:SHRIVER-KENNEDY"
+          },
+          {
+            "xRef": "@F3@"
+          },
+          {
+            "Father": "Robert Sargent SHRIVER"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Eunice Mary KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Robert Sargent SHRIVER",
+        "nprops": [
+          {
+            "Birth": "9 NOV 1915|Westminster, MD"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Robert Sargent SHRIVER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I7@"
+          }
+        ]
+      },
+      {
+        "name": "Robert Sargent SHRIVER",
+        "nprops": [
+          {
+            "Name": "Robert Sargent SHRIVER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I9@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Timothy SHRIVER",
+        "nprops": [
+          {
+            "Name": "Timothy SHRIVER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I12@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Mark Kennedy SHRIVER",
+        "nprops": [
+          {
+            "Birth": "FEB 1964|Washington, DC"
+          },
+          {
+            "Name": "Mark Kennedy SHRIVER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I13@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Anthony Paul SHRIVER",
+        "nprops": [
+          {
+            "Birth": "20 JUL 1965|Boston, MA"
+          },
+          {
+            "Name": "Anthony Paul SHRIVER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I14@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Fam:KENNEDY-SKAKEL",
+        "nprops": [
+          {
+            "Name": "Fam:KENNEDY-SKAKEL"
+          },
+          {
+            "xRef": "@F6@"
+          },
+          {
+            "Father": "Robert Francis KENNEDY"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Ethel SKAKEL"
+          },
+          {
+            "Marriage": "17 JUN 1950|Greenwich, Connecticut"
+          }
+        ]
+      },
+      {
+        "name": "Ethel SKAKEL",
+        "nprops": [
+          {
+            "Name": "Ethel SKAKEL"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I22@"
+          }
+        ]
+      },
+      {
+        "name": "Kathleen Hartington KENNEDY",
+        "nprops": [
+          {
+            "Name": "Kathleen Hartington KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I23@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Joseph Patrick KENNEDY",
+        "nprops": [
+          {
+            "Name": "Joseph Patrick KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I24@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Robert Francis KENNEDY",
+        "nprops": [
+          {
+            "Name": "Robert Francis KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I25@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "David Anthony KENNEDY",
+        "nprops": [
+          {
+            "Name": "David Anthony KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I26@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Mary Courtney KENNEDY",
+        "nprops": [
+          {
+            "Name": "Mary Courtney KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I27@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Michael L. KENNEDY",
+        "nprops": [
+          {
+            "Name": "Michael L. KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I28@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Mary Kerry KENNEDY",
+        "nprops": [
+          {
+            "Name": "Mary Kerry KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I29@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Christopher George KENNEDY",
+        "nprops": [
+          {
+            "Birth": "4 JUN 1963|Boston, MA"
+          },
+          {
+            "Name": "Christopher George KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I30@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Matthew Maxwell Taylor KENNEDY",
+        "nprops": [
+          {
+            "Birth": "9 JAN 1965|New York"
+          },
+          {
+            "Name": "Matthew Maxwell Taylor KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I31@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Douglas Harriman KENNEDY",
+        "nprops": [
+          {
+            "Birth": "24 MAR 1967|Washington, DC"
+          },
+          {
+            "Name": "Douglas Harriman KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I32@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Rory Elizabeth KENNEDY",
+        "nprops": [
+          {
+            "Birth": "12 DEC 1968|Washington, DC"
+          },
+          {
+            "Name": "Rory Elizabeth KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I33@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:LAWFORD-KENNEDY",
+        "nprops": [
+          {
+            "Name": "Fam:LAWFORD-KENNEDY"
+          },
+          {
+            "xRef": "@F5@"
+          },
+          {
+            "Father": "Peter LAWFORD"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Patricia KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Peter LAWFORD",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Peter LAWFORD"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I15@"
+          }
+        ]
+      },
+      {
+        "name": "Christopher LAWFORD",
+        "nprops": [
+          {
+            "Name": "Christopher LAWFORD"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I17@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Victoria LAWFORD",
+        "nprops": [
+          {
+            "Name": "Victoria LAWFORD"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I18@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Sydney LAWFORD",
+        "nprops": [
+          {
+            "Name": "Sydney LAWFORD"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I19@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Robin LAWFORD",
+        "nprops": [
+          {
+            "Name": "Robin LAWFORD"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I20@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:KENNEDY-BENNETT",
+        "nprops": [
+          {
+            "Name": "Fam:KENNEDY-BENNETT"
+          },
+          {
+            "xRef": "@F8@"
+          },
+          {
+            "Father": "Edward Moore KENNEDY"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Virginia Joan BENNETT"
+          }
+        ]
+      },
+      {
+        "name": "Virginia Joan BENNETT",
+        "nprops": [
+          {
+            "Name": "Virginia Joan BENNETT"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I40@"
+          }
+        ]
+      },
+      {
+        "name": "Kara Ann KENNEDY",
+        "nprops": [
+          {
+            "Name": "Kara Ann KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I41@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Edward More KENNEDY",
+        "nprops": [
+          {
+            "Name": "Edward More KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I42@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Patrick Joseph KENNEDY",
+        "nprops": [
+          {
+            "Name": "Patrick Joseph KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I43@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Fam:ONASSIS-BOUVIER",
+        "nprops": [
+          {
+            "Name": "Fam:ONASSIS-BOUVIER"
+          },
+          {
+            "xRef": "@F15@"
+          },
+          {
+            "Father": "Aristotle ONASSIS"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Jacqueline BOUVIER"
+          }
+        ]
+      },
+      {
+        "name": "Aristotle ONASSIS",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Aristotle ONASSIS"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I59@"
+          }
+        ]
+      },
+      {
+        "name": "Jacqueline BOUVIER",
+        "nprops": [
+          {
+            "Death": "19 MAY 1994|NYC, NY"
+          },
+          {
+            "Burial": "23 MAY 1994|Arlington National, VA"
+          },
+          {
+            "Name": "Jacqueline BOUVIER"
+          },
+          {
+            "Birth": "28 JUL 1929|Southampton, Long Island, NY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I53@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:SMITH-KENNEDY",
+        "nprops": [
+          {
+            "Name": "Fam:SMITH-KENNEDY"
+          },
+          {
+            "xRef": "@F7@"
+          },
+          {
+            "Father": "Stephen Edward SMITH"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Jean Ann KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Stephen Edward SMITH",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Stephen Edward SMITH"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I34@"
+          }
+        ]
+      },
+      {
+        "name": "Stephen SMITH",
+        "nprops": [
+          {
+            "Name": "Stephen SMITH"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I36@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "William Kennedy SMITH",
+        "nprops": [
+          {
+            "Birth": "SEP 1960|Boston, MA"
+          },
+          {
+            "Name": "William Kennedy SMITH"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I37@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Amanda SMITH",
+        "nprops": [
+          {
+            "Name": "Amanda SMITH"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I38@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:BURKE-KENNEDY",
+        "nprops": [
+          {
+            "Name": "Fam:BURKE-KENNEDY"
+          },
+          {
+            "xRef": "@F14@"
+          },
+          {
+            "Father": "Charles BURKE"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Margaret KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Laurence KANE",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Laurence KANE"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I66@"
+          }
+        ]
+      },
+      {
+        "name": "Mary KENNEDY",
+        "nprops": [
+          {
+            "Birth": "9 AUG 1851|Boston, MA"
+          },
+          {
+            "Name": "Mary KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I60@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:ACHINCLOSS-LEE",
+        "nprops": [
+          {
+            "Name": "Fam:ACHINCLOSS-LEE"
+          },
+          {
+            "xRef": "@F19@"
+          },
+          {
+            "Father": "Hugh ACHINCLOSS"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Janet LEE"
+          }
+        ]
+      },
+      {
+        "name": "Hugh ACHINCLOSS",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Hugh ACHINCLOSS"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I69@"
+          }
+        ]
+      },
+      {
+        "name": "Janet LEE",
+        "nprops": [
+          {
+            "Name": "Janet LEE"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I49@"
+          }
+        ]
+      },
+      {
+        "name": "Charles BURKE",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Charles BURKE"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I58@"
+          }
+        ]
+      },
+      {
+        "name": "Margaret KENNEDY",
+        "nprops": [
+          {
+            "Name": "Margaret KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I57@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:MAHONEY-KENNEDY",
+        "nprops": [
+          {
+            "Marriage": "22 SEP 1872|Boston, MA"
+          },
+          {
+            "Name": "Fam:MAHONEY-KENNEDY"
+          },
+          {
+            "xRef": "@F17@"
+          },
+          {
+            "Father": "Humphrey MAHONEY"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Johanna KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Humphrey MAHONEY",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Humphrey MAHONEY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I64@"
+          }
+        ]
+      },
+      {
+        "name": "Johanna KENNEDY",
+        "nprops": [
+          {
+            "Name": "Johanna KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I61@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:KENNEDY-HICKEY",
+        "nprops": [
+          {
+            "Name": "Fam:KENNEDY-HICKEY"
+          },
+          {
+            "xRef": "@F9@"
+          },
+          {
+            "Father": "Patrick Joseph KENNEDY"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Mary Augusta HICKEY"
+          }
+        ]
+      },
+      {
+        "name": "Patrick Joseph KENNEDY",
+        "nprops": [
+          {
+            "Birth": "14 JAN 1858|Boston, MA"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Patrick Joseph KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I44@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Mary Augusta HICKEY",
+        "nprops": [
+          {
+            "Name": "Mary Augusta HICKEY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I45@"
+          }
+        ]
+      },
+      {
+        "name": "Loretta KENNEDY",
+        "nprops": [
+          {
+            "Birth": "1892|Boston, MA"
+          },
+          {
+            "Name": "Loretta KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I67@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:KANE-KENNEDY",
+        "nprops": [
+          {
+            "Marriage": "1883|Boston, MA"
+          },
+          {
+            "Name": "Fam:KANE-KENNEDY"
+          },
+          {
+            "xRef": "@F16@"
+          },
+          {
+            "Father": "Laurence KANE"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Mary KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Fam:CAULFIELD-KENNEDY",
+        "nprops": [
+          {
+            "Marriage": "1882|Boston, MA"
+          },
+          {
+            "Name": "Fam:CAULFIELD-KENNEDY"
+          },
+          {
+            "xRef": "@F18@"
+          },
+          {
+            "Father": "John T. CAULFIELD"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Margaret KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "John T. CAULFIELD",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "John T. CAULFIELD"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I65@"
+          }
+        ]
+      },
+      {
+        "name": "Margaret KENNEDY",
+        "nprops": [
+          {
+            "Birth": "18 JUL 1855|Boston, MA"
+          },
+          {
+            "Name": "Margaret KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I63@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:BOUVIER-LEE",
+        "nprops": [
+          {
+            "Name": "Fam:BOUVIER-LEE"
+          },
+          {
+            "xRef": "@F11@"
+          },
+          {
+            "Father": "John Vernou BOUVIER"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Janet LEE"
+          }
+        ]
+      },
+      {
+        "name": "John Vernou BOUVIER",
+        "nprops": [
+          {
+            "Burial": "null|St. Philomena's Cemetery, NY"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "John Vernou BOUVIER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I48@"
+          },
+          {
+            "Death": "AUG 1957|Lennox Hill Hosp., NY"
+          }
+        ]
+      },
+      {
+        "name": "Lee BOUVIER",
+        "nprops": [
+          {
+            "Name": "Lee BOUVIER"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I68@"
+          },
+          {
+            "Sex": "F"
+          }
+        ]
+      },
+      {
+        "name": "Fam:KENNEDY-MURPHY",
+        "nprops": [
+          {
+            "Name": "Fam:KENNEDY-MURPHY"
+          },
+          {
+            "xRef": "@F10@"
+          },
+          {
+            "Father": "Patrick KENNEDY"
+          },
+          {
+            "Marriage": "28 SEP 1849|Holy Cross Cathedral, Boston, MA"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Bridget MURPHY"
+          }
+        ]
+      },
+      {
+        "name": "Patrick KENNEDY",
+        "nprops": [
+          {
+            "Death": "22 NOV 1858|Boston, MA"
+          },
+          {
+            "Birth": "1823|Dunganstown, Ireland"
+          },
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "Patrick KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I46@"
+          }
+        ]
+      },
+      {
+        "name": "Bridget MURPHY",
+        "nprops": [
+          {
+            "Burial": "null|Cathedral Of The Holy Cross, MA"
+          },
+          {
+            "Death": "20 DEC 1888|Boston, MA"
+          },
+          {
+            "Name": "Bridget MURPHY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I47@"
+          }
+        ]
+      },
+      {
+        "name": "John KENNEDY",
+        "nprops": [
+          {
+            "Birth": "4 JAN 1854|Boston, MA"
+          },
+          {
+            "Name": "John KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I62@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Fam:KENNEDY-BOUVIER",
+        "nprops": [
+          {
+            "Marriage": "12 SEP 1953|Newport, RI"
+          },
+          {
+            "Name": "Fam:KENNEDY-BOUVIER"
+          },
+          {
+            "xRef": "@F13@"
+          },
+          {
+            "Father": "John Fitzgerald KENNEDY"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Jacqueline BOUVIER"
+          }
+        ]
+      },
+      {
+        "name": "Caroline Bouvier KENNEDY",
+        "nprops": [
+          {
+            "Birth": "27 NOV 1957|New York"
+          },
+          {
+            "Sex": "F"
+          },
+          {
+            "Name": "Caroline Bouvier KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I54@"
+          },
+          {
+            "Christening": "13 DEC 1957 |St. Patricks Cathedral"
+          }
+        ]
+      },
+      {
+        "name": "John Fitzgerald KENNEDY",
+        "nprops": [
+          {
+            "Birth": "25 NOV 1960|Washington, DC"
+          },
+          {
+            "Name": "John Fitzgerald KENNEDY"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I55@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Patrick Bouvier KENNEDY",
+        "nprops": [
+          {
+            "Death": "9 AUG 1963|Boston, Mass"
+          },
+          {
+            "Name": "Patrick Bouvier KENNEDY"
+          },
+          {
+            "Birth": "7 AUG 1963|Otis Air Force B, Mass"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I56@"
+          },
+          {
+            "Sex": "M"
+          }
+        ]
+      },
+      {
+        "name": "Fam:FITZGERALD-HANNON",
+        "nprops": [
+          {
+            "Name": "Fam:FITZGERALD-HANNON"
+          },
+          {
+            "xRef": "@F12@"
+          },
+          {
+            "Father": "John F. FITZGERALD"
+          },
+          {
+            "IND|FAM": "FAM"
+          },
+          {
+            "Mother": "Josephine Mary HANNON"
+          }
+        ]
+      },
+      {
+        "name": "John F. FITZGERALD",
+        "nprops": [
+          {
+            "LineControl": "gedcomFAM"
+          },
+          {
+            "Name": "John F. FITZGERALD"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I50@"
+          }
+        ]
+      },
+      {
+        "name": "Josephine Mary HANNON",
+        "nprops": [
+          {
+            "Name": "Josephine Mary HANNON"
+          },
+          {
+            "IND|FAM": "IND"
+          },
+          {
+            "xRef": "@I51@"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "name": "@F6@-@I33@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Rory Elizabeth KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I33@"
+          }
+        ]
+      },
+      {
+        "name": "Peter LAWFORD-Fam:LAWFORD-KENNEDY",
+        "leftnode": "Peter LAWFORD",
+        "rightnode": "Fam:LAWFORD-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Name": "Peter LAWFORD-Fam:LAWFORD-KENNEDY"
+          },
+          {
+            "Father": "Peter LAWFORD"
+          }
+        ]
+      },
+      {
+        "name": "Patricia KENNEDY-Fam:LAWFORD-KENNEDY",
+        "leftnode": "Patricia KENNEDY",
+        "rightnode": "Fam:LAWFORD-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Patricia KENNEDY"
+          },
+          {
+            "Name": "Patricia KENNEDY-Fam:LAWFORD-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "@F5@-@I17@",
+        "leftnode": "Fam:LAWFORD-KENNEDY",
+        "rightnode": "Christopher LAWFORD",
+        "lprops": [
+          {
+            "Name": "@F5@-@I17@"
+          }
+        ]
+      },
+      {
+        "name": "@F5@-@I18@",
+        "leftnode": "Fam:LAWFORD-KENNEDY",
+        "rightnode": "Victoria LAWFORD",
+        "lprops": [
+          {
+            "Name": "@F5@-@I18@"
+          }
+        ]
+      },
+      {
+        "name": "@F5@-@I19@",
+        "leftnode": "Fam:LAWFORD-KENNEDY",
+        "rightnode": "Sydney LAWFORD",
+        "lprops": [
+          {
+            "Name": "@F5@-@I19@"
+          }
+        ]
+      },
+      {
+        "name": "@F5@-@I20@",
+        "leftnode": "Fam:LAWFORD-KENNEDY",
+        "rightnode": "Robin LAWFORD",
+        "lprops": [
+          {
+            "Name": "@F5@-@I20@"
+          }
+        ]
+      },
+      {
+        "name": "Edward Moore KENNEDY-Fam:KENNEDY-BENNETT",
+        "leftnode": "Edward Moore KENNEDY",
+        "rightnode": "Fam:KENNEDY-BENNETT",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Edward Moore KENNEDY"
+          },
+          {
+            "Name": "Edward Moore KENNEDY-Fam:KENNEDY-BENNETT"
+          }
+        ]
+      },
+      {
+        "name": "Virginia Joan BENNETT-Fam:KENNEDY-BENNETT",
+        "leftnode": "Virginia Joan BENNETT",
+        "rightnode": "Fam:KENNEDY-BENNETT",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Virginia Joan BENNETT"
+          },
+          {
+            "Name": "Virginia Joan BENNETT-Fam:KENNEDY-BENNETT"
+          }
+        ]
+      },
+      {
+        "name": "@F8@-@I41@",
+        "leftnode": "Fam:KENNEDY-BENNETT",
+        "rightnode": "Kara Ann KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F8@-@I41@"
+          }
+        ]
+      },
+      {
+        "name": "@F8@-@I42@",
+        "leftnode": "Fam:KENNEDY-BENNETT",
+        "rightnode": "Edward More KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F8@-@I42@"
+          }
+        ]
+      },
+      {
+        "name": "@F8@-@I43@",
+        "leftnode": "Fam:KENNEDY-BENNETT",
+        "rightnode": "Patrick Joseph KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F8@-@I43@"
+          }
+        ]
+      },
+      {
+        "name": "Aristotle ONASSIS-Fam:ONASSIS-BOUVIER",
+        "leftnode": "Aristotle ONASSIS",
+        "rightnode": "Fam:ONASSIS-BOUVIER",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Aristotle ONASSIS"
+          },
+          {
+            "Name": "Aristotle ONASSIS-Fam:ONASSIS-BOUVIER"
+          }
+        ]
+      },
+      {
+        "name": "Jacqueline BOUVIER-Fam:ONASSIS-BOUVIER",
+        "leftnode": "Jacqueline BOUVIER",
+        "rightnode": "Fam:ONASSIS-BOUVIER",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Jacqueline BOUVIER"
+          },
+          {
+            "Name": "Jacqueline BOUVIER-Fam:ONASSIS-BOUVIER"
+          }
+        ]
+      },
+      {
+        "name": "Stephen Edward SMITH-Fam:SMITH-KENNEDY",
+        "leftnode": "Stephen Edward SMITH",
+        "rightnode": "Fam:SMITH-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Stephen Edward SMITH"
+          },
+          {
+            "Name": "Stephen Edward SMITH-Fam:SMITH-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Jean Ann KENNEDY-Fam:SMITH-KENNEDY",
+        "leftnode": "Jean Ann KENNEDY",
+        "rightnode": "Fam:SMITH-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Name": "Jean Ann KENNEDY-Fam:SMITH-KENNEDY"
+          },
+          {
+            "Mother": "Jean Ann KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "@F7@-@I36@",
+        "leftnode": "Fam:SMITH-KENNEDY",
+        "rightnode": "Stephen SMITH",
+        "lprops": [
+          {
+            "Name": "@F7@-@I36@"
+          }
+        ]
+      },
+      {
+        "name": "@F7@-@I37@",
+        "leftnode": "Fam:SMITH-KENNEDY",
+        "rightnode": "William Kennedy SMITH",
+        "lprops": [
+          {
+            "Name": "@F7@-@I37@"
+          }
+        ]
+      },
+      {
+        "name": "@F7@-@I38@",
+        "leftnode": "Fam:SMITH-KENNEDY",
+        "rightnode": "Amanda SMITH",
+        "lprops": [
+          {
+            "Name": "@F7@-@I38@"
+          }
+        ]
+      },
+      {
+        "name": "Charles BURKE-Fam:BURKE-KENNEDY",
+        "leftnode": "Charles BURKE",
+        "rightnode": "Fam:BURKE-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Name": "Charles BURKE-Fam:BURKE-KENNEDY"
+          },
+          {
+            "Father": "Charles BURKE"
+          }
+        ]
+      },
+      {
+        "name": "Margaret KENNEDY-Fam:BURKE-KENNEDY",
+        "leftnode": "Margaret KENNEDY",
+        "rightnode": "Fam:BURKE-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Name": "Margaret KENNEDY-Fam:BURKE-KENNEDY"
+          },
+          {
+            "Mother": "Margaret KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Humphrey MAHONEY-Fam:MAHONEY-KENNEDY",
+        "leftnode": "Humphrey MAHONEY",
+        "rightnode": "Fam:MAHONEY-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Humphrey MAHONEY"
+          },
+          {
+            "Name": "Humphrey MAHONEY-Fam:MAHONEY-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Johanna KENNEDY-Fam:MAHONEY-KENNEDY",
+        "leftnode": "Johanna KENNEDY",
+        "rightnode": "Fam:MAHONEY-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Johanna KENNEDY"
+          },
+          {
+            "Name": "Johanna KENNEDY-Fam:MAHONEY-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Patrick Joseph KENNEDY-Fam:KENNEDY-HICKEY",
+        "leftnode": "Patrick Joseph KENNEDY",
+        "rightnode": "Fam:KENNEDY-HICKEY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Patrick Joseph KENNEDY"
+          },
+          {
+            "Name": "Patrick Joseph KENNEDY-Fam:KENNEDY-HICKEY"
+          }
+        ]
+      },
+      {
+        "name": "Mary Augusta HICKEY-Fam:KENNEDY-HICKEY",
+        "leftnode": "Mary Augusta HICKEY",
+        "rightnode": "Fam:KENNEDY-HICKEY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Mary Augusta HICKEY"
+          },
+          {
+            "Name": "Mary Augusta HICKEY-Fam:KENNEDY-HICKEY"
+          }
+        ]
+      },
+      {
+        "name": "@F9@-@I1@",
+        "leftnode": "Fam:KENNEDY-HICKEY",
+        "rightnode": "Joseph Patrick KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F9@-@I1@"
+          }
+        ]
+      },
+      {
+        "name": "@F9@-@I67@",
+        "leftnode": "Fam:KENNEDY-HICKEY",
+        "rightnode": "Loretta KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F9@-@I67@"
+          }
+        ]
+      },
+      {
+        "name": "@F9@-@I57@",
+        "leftnode": "Fam:KENNEDY-HICKEY",
+        "rightnode": "Margaret KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F9@-@I57@"
+          }
+        ]
+      },
+      {
+        "name": "Laurence KANE-Fam:KANE-KENNEDY",
+        "leftnode": "Laurence KANE",
+        "rightnode": "Fam:KANE-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Name": "Laurence KANE-Fam:KANE-KENNEDY"
+          },
+          {
+            "Father": "Laurence KANE"
+          }
+        ]
+      },
+      {
+        "name": "Mary KENNEDY-Fam:KANE-KENNEDY",
+        "leftnode": "Mary KENNEDY",
+        "rightnode": "Fam:KANE-KENNEDY",
+        "lprops": [
+          {
+            "Name": "Mary KENNEDY-Fam:KANE-KENNEDY"
+          },
+          {
+            "Mother": "Mary KENNEDY"
+          },
+          {
+            "Relation": "MOTHER"
+          }
+        ]
+      },
+      {
+        "name": "Hugh ACHINCLOSS-Fam:ACHINCLOSS-LEE",
+        "leftnode": "Hugh ACHINCLOSS",
+        "rightnode": "Fam:ACHINCLOSS-LEE",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Name": "Hugh ACHINCLOSS-Fam:ACHINCLOSS-LEE"
+          },
+          {
+            "Father": "Hugh ACHINCLOSS"
+          }
+        ]
+      },
+      {
+        "name": "Janet LEE-Fam:ACHINCLOSS-LEE",
+        "leftnode": "Janet LEE",
+        "rightnode": "Fam:ACHINCLOSS-LEE",
+        "lprops": [
+          {
+            "Name": "Janet LEE-Fam:ACHINCLOSS-LEE"
+          },
+          {
+            "Mother": "Janet LEE"
+          },
+          {
+            "Relation": "MOTHER"
+          }
+        ]
+      },
+      {
+        "name": "John T. CAULFIELD-Fam:CAULFIELD-KENNEDY",
+        "leftnode": "John T. CAULFIELD",
+        "rightnode": "Fam:CAULFIELD-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "John T. CAULFIELD"
+          },
+          {
+            "Name": "John T. CAULFIELD-Fam:CAULFIELD-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Margaret KENNEDY-Fam:CAULFIELD-KENNEDY",
+        "leftnode": "Margaret KENNEDY",
+        "rightnode": "Fam:CAULFIELD-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Margaret KENNEDY"
+          },
+          {
+            "Name": "Margaret KENNEDY-Fam:CAULFIELD-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "John Vernou BOUVIER-Fam:BOUVIER-LEE",
+        "leftnode": "John Vernou BOUVIER",
+        "rightnode": "Fam:BOUVIER-LEE",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "John Vernou BOUVIER"
+          },
+          {
+            "Name": "John Vernou BOUVIER-Fam:BOUVIER-LEE"
+          }
+        ]
+      },
+      {
+        "name": "Janet LEE-Fam:BOUVIER-LEE",
+        "leftnode": "Janet LEE",
+        "rightnode": "Fam:BOUVIER-LEE",
+        "lprops": [
+          {
+            "Name": "Janet LEE-Fam:BOUVIER-LEE"
+          },
+          {
+            "Mother": "Janet LEE"
+          },
+          {
+            "Relation": "MOTHER"
+          }
+        ]
+      },
+      {
+        "name": "@F11@-@I53@",
+        "leftnode": "Fam:BOUVIER-LEE",
+        "rightnode": "Jacqueline BOUVIER",
+        "lprops": [
+          {
+            "Name": "@F11@-@I53@"
+          }
+        ]
+      },
+      {
+        "name": "@F11@-@I68@",
+        "leftnode": "Fam:BOUVIER-LEE",
+        "rightnode": "Lee BOUVIER",
+        "lprops": [
+          {
+            "Name": "@F11@-@I68@"
+          }
+        ]
+      },
+      {
+        "name": "Patrick KENNEDY-Fam:KENNEDY-MURPHY",
+        "leftnode": "Patrick KENNEDY",
+        "rightnode": "Fam:KENNEDY-MURPHY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Name": "Patrick KENNEDY-Fam:KENNEDY-MURPHY"
+          },
+          {
+            "Father": "Patrick KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Bridget MURPHY-Fam:KENNEDY-MURPHY",
+        "leftnode": "Bridget MURPHY",
+        "rightnode": "Fam:KENNEDY-MURPHY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Name": "Bridget MURPHY-Fam:KENNEDY-MURPHY"
+          },
+          {
+            "Mother": "Bridget MURPHY"
+          }
+        ]
+      },
+      {
+        "name": "@F10@-@I60@",
+        "leftnode": "Fam:KENNEDY-MURPHY",
+        "rightnode": "Mary KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F10@-@I60@"
+          }
+        ]
+      },
+      {
+        "name": "@F10@-@I61@",
+        "leftnode": "Fam:KENNEDY-MURPHY",
+        "rightnode": "Johanna KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F10@-@I61@"
+          }
+        ]
+      },
+      {
+        "name": "@F10@-@I62@",
+        "leftnode": "Fam:KENNEDY-MURPHY",
+        "rightnode": "John KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F10@-@I62@"
+          }
+        ]
+      },
+      {
+        "name": "@F10@-@I63@",
+        "leftnode": "Fam:KENNEDY-MURPHY",
+        "rightnode": "Margaret KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F10@-@I63@"
+          }
+        ]
+      },
+      {
+        "name": "@F10@-@I44@",
+        "leftnode": "Fam:KENNEDY-MURPHY",
+        "rightnode": "Patrick Joseph KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F10@-@I44@"
+          }
+        ]
+      },
+      {
+        "name": "John Fitzgerald KENNEDY-Fam:KENNEDY-BOUVIER",
+        "leftnode": "John Fitzgerald KENNEDY",
+        "rightnode": "Fam:KENNEDY-BOUVIER",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "John Fitzgerald KENNEDY"
+          },
+          {
+            "Name": "John Fitzgerald KENNEDY-Fam:KENNEDY-BOUVIER"
+          }
+        ]
+      },
+      {
+        "name": "Jacqueline BOUVIER-Fam:KENNEDY-BOUVIER",
+        "leftnode": "Jacqueline BOUVIER",
+        "rightnode": "Fam:KENNEDY-BOUVIER",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Jacqueline BOUVIER"
+          },
+          {
+            "Name": "Jacqueline BOUVIER-Fam:KENNEDY-BOUVIER"
+          }
+        ]
+      },
+      {
+        "name": "@F13@-@I54@",
+        "leftnode": "Fam:KENNEDY-BOUVIER",
+        "rightnode": "Caroline Bouvier KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F13@-@I54@"
+          }
+        ]
+      },
+      {
+        "name": "@F13@-@I55@",
+        "leftnode": "Fam:KENNEDY-BOUVIER",
+        "rightnode": "John Fitzgerald KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F13@-@I55@"
+          }
+        ]
+      },
+      {
+        "name": "@F13@-@I56@",
+        "leftnode": "Fam:KENNEDY-BOUVIER",
+        "rightnode": "Patrick Bouvier KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F13@-@I56@"
+          }
+        ]
+      },
+      {
+        "name": "John F. FITZGERALD-Fam:FITZGERALD-HANNON",
+        "leftnode": "John F. FITZGERALD",
+        "rightnode": "Fam:FITZGERALD-HANNON",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "John F. FITZGERALD"
+          },
+          {
+            "Name": "John F. FITZGERALD-Fam:FITZGERALD-HANNON"
+          }
+        ]
+      },
+      {
+        "name": "Josephine Mary HANNON-Fam:FITZGERALD-HANNON",
+        "leftnode": "Josephine Mary HANNON",
+        "rightnode": "Fam:FITZGERALD-HANNON",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Josephine Mary HANNON"
+          },
+          {
+            "Name": "Josephine Mary HANNON-Fam:FITZGERALD-HANNON"
+          }
+        ]
+      },
+      {
+        "name": "@F12@-@I2@",
+        "leftnode": "Fam:FITZGERALD-HANNON",
+        "rightnode": "Rose FITZGERALD",
+        "lprops": [
+          {
+            "Name": "@F12@-@I2@"
+          }
+        ]
+      },
+      {
+        "name": "William John Robert CAVENDISH-Fam:CAVENDISH-KENNEDY",
+        "leftnode": "William John Robert CAVENDISH",
+        "rightnode": "Fam:CAVENDISH-KENNEDY",
+        "lprops": [
+          {
+            "Name": "William John Robert CAVENDISH-Fam:CAVENDISH-KENNEDY"
+          },
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "William John Robert CAVENDISH"
+          }
+        ]
+      },
+      {
+        "name": "Kathleen KENNEDY-Fam:CAVENDISH-KENNEDY",
+        "leftnode": "Kathleen KENNEDY",
+        "rightnode": "Fam:CAVENDISH-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Kathleen KENNEDY"
+          },
+          {
+            "Name": "Kathleen KENNEDY-Fam:CAVENDISH-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Joseph Patrick KENNEDY-Fam:KENNEDY-FITZGERALD",
+        "leftnode": "Joseph Patrick KENNEDY",
+        "rightnode": "Fam:KENNEDY-FITZGERALD",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Joseph Patrick KENNEDY"
+          },
+          {
+            "Name": "Joseph Patrick KENNEDY-Fam:KENNEDY-FITZGERALD"
+          }
+        ]
+      },
+      {
+        "name": "Rose FITZGERALD-Fam:KENNEDY-FITZGERALD",
+        "leftnode": "Rose FITZGERALD",
+        "rightnode": "Fam:KENNEDY-FITZGERALD",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Rose FITZGERALD"
+          },
+          {
+            "Name": "Rose FITZGERALD-Fam:KENNEDY-FITZGERALD"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I3@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "Joseph Patrick KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I3@"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I52@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "John Fitzgerald KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I52@"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I4@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "Rosemary KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I4@"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I6@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "Kathleen KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I6@"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I8@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "Eunice Mary KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I8@"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I16@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "Patricia KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I16@"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I21@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "Robert Francis KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I21@"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I35@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "Jean Ann KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I35@"
+          }
+        ]
+      },
+      {
+        "name": "@F1@-@I39@",
+        "leftnode": "Fam:KENNEDY-FITZGERALD",
+        "rightnode": "Edward Moore KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F1@-@I39@"
+          }
+        ]
+      },
+      {
+        "name": "Arnold SCHWARZENEGGER-Fam:SCHWARZENEGGER-SHRIVER",
+        "leftnode": "Arnold SCHWARZENEGGER",
+        "rightnode": "Fam:SCHWARZENEGGER-SHRIVER",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Arnold SCHWARZENEGGER"
+          },
+          {
+            "Name": "Arnold SCHWARZENEGGER-Fam:SCHWARZENEGGER-SHRIVER"
+          }
+        ]
+      },
+      {
+        "name": "Maria SHRIVER-Fam:SCHWARZENEGGER-SHRIVER",
+        "leftnode": "Maria SHRIVER",
+        "rightnode": "Fam:SCHWARZENEGGER-SHRIVER",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Maria SHRIVER"
+          },
+          {
+            "Name": "Maria SHRIVER-Fam:SCHWARZENEGGER-SHRIVER"
+          }
+        ]
+      },
+      {
+        "name": "Robert Sargent SHRIVER-Fam:SHRIVER-KENNEDY",
+        "leftnode": "Robert Sargent SHRIVER",
+        "rightnode": "Fam:SHRIVER-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Robert Sargent SHRIVER"
+          },
+          {
+            "Name": "Robert Sargent SHRIVER-Fam:SHRIVER-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "Eunice Mary KENNEDY-Fam:SHRIVER-KENNEDY",
+        "leftnode": "Eunice Mary KENNEDY",
+        "rightnode": "Fam:SHRIVER-KENNEDY",
+        "lprops": [
+          {
+            "Relation": "MOTHER"
+          },
+          {
+            "Mother": "Eunice Mary KENNEDY"
+          },
+          {
+            "Name": "Eunice Mary KENNEDY-Fam:SHRIVER-KENNEDY"
+          }
+        ]
+      },
+      {
+        "name": "@F3@-@I9@",
+        "leftnode": "Fam:SHRIVER-KENNEDY",
+        "rightnode": "Robert Sargent SHRIVER",
+        "lprops": [
+          {
+            "Name": "@F3@-@I9@"
+          }
+        ]
+      },
+      {
+        "name": "@F3@-@I11@",
+        "leftnode": "Fam:SHRIVER-KENNEDY",
+        "rightnode": "Maria SHRIVER",
+        "lprops": [
+          {
+            "Name": "@F3@-@I11@"
+          }
+        ]
+      },
+      {
+        "name": "@F3@-@I12@",
+        "leftnode": "Fam:SHRIVER-KENNEDY",
+        "rightnode": "Timothy SHRIVER",
+        "lprops": [
+          {
+            "Name": "@F3@-@I12@"
+          }
+        ]
+      },
+      {
+        "name": "@F3@-@I13@",
+        "leftnode": "Fam:SHRIVER-KENNEDY",
+        "rightnode": "Mark Kennedy SHRIVER",
+        "lprops": [
+          {
+            "Name": "@F3@-@I13@"
+          }
+        ]
+      },
+      {
+        "name": "@F3@-@I14@",
+        "leftnode": "Fam:SHRIVER-KENNEDY",
+        "rightnode": "Anthony Paul SHRIVER",
+        "lprops": [
+          {
+            "Name": "@F3@-@I14@"
+          }
+        ]
+      },
+      {
+        "name": "Robert Francis KENNEDY-Fam:KENNEDY-SKAKEL",
+        "leftnode": "Robert Francis KENNEDY",
+        "rightnode": "Fam:KENNEDY-SKAKEL",
+        "lprops": [
+          {
+            "Relation": "FATHER"
+          },
+          {
+            "Father": "Robert Francis KENNEDY"
+          },
+          {
+            "Name": "Robert Francis KENNEDY-Fam:KENNEDY-SKAKEL"
+          }
+        ]
+      },
+      {
+        "name": "Ethel SKAKEL-Fam:KENNEDY-SKAKEL",
+        "leftnode": "Ethel SKAKEL",
+        "rightnode": "Fam:KENNEDY-SKAKEL",
+        "lprops": [
+          {
+            "Name": "Ethel SKAKEL-Fam:KENNEDY-SKAKEL"
+          },
+          {
+            "Mother": "Ethel SKAKEL"
+          },
+          {
+            "Relation": "MOTHER"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I23@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Kathleen Hartington KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I23@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I24@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Joseph Patrick KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I24@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I25@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Robert Francis KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I25@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I26@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "David Anthony KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I26@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I27@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Mary Courtney KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I27@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I28@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Michael L. KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I28@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I29@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Mary Kerry KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I29@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I30@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Christopher George KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I30@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I31@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Matthew Maxwell Taylor KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I31@"
+          }
+        ]
+      },
+      {
+        "name": "@F6@-@I32@",
+        "leftnode": "Fam:KENNEDY-SKAKEL",
+        "rightnode": "Douglas Harriman KENNEDY",
+        "lprops": [
+          {
+            "Name": "@F6@-@I32@"
+          }
+        ]
+      }
+    ]
+  }
+}

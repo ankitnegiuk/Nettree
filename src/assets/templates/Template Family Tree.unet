@@ -1,0 +1,46 @@
+{
+    "network": {
+      "name": "Template Family Tree",
+      "netprops": [
+        {
+          "NetworkKnownAs": "Network"
+        },
+        {
+          "NodeKnownAs": "Node"
+        },
+        {
+          "LinkKnownAs": "Link"
+        },
+        {
+          "version": "20200820 1200."
+        },
+        {
+          "linespec": "Genealogy"
+        },
+        {
+            "interface": "gedcomIface"
+        },
+        {
+            "filename": "gedcomiface.unet"
+        }
+      ],
+      "nodes": [
+        {
+            "name": "FAM",
+            "nprops": [
+                {"Marriage":true},
+                {"FATHER":true},
+                {"Place":false}
+            ]
+        },
+        {
+            "name": "IND",
+            "nprops": [
+              {"Gender":false},
+              {"Age":true}
+            ]
+        }
+      ]
+    }
+    
+}

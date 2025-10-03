@@ -1,0 +1,203 @@
+<!-- <h1 style="text-align: center;margin-top: 20px;">Create .unet File</h1> -->
+<!-- <div class="downloadBTn">
+    <button (click)="downloadJson()" style="float: right;" class="addBtn yellowBG">Download .unet</button>
+</div> -->
+<div class="baseClass">
+    <div class="class1">
+        <div class="divClass">
+            <p class="text-center heading1" style="padding-top: 5px;">Network File</p>
+        </div>
+        <div>
+            <!-- Network URL:  -->
+            <!-- <div class="col4 pinkBG">
+                <div style="padding: 10px;">
+                    <label style="margin-right: 5px;">Network URL: </label>
+                    <input type="text" class="customForm" [(ngModel)]="nodeUrl">
+                </div>
+            </div> -->
+
+            <!-- Network Name:  -->
+            <div class="col4 pinkBG">
+                <div style="padding: 10px;">
+                    <label style="margin-right: 5px;">Network Name: </label>
+                    <input type="text" class="customForm" [(ngModel)]="networkName" (keyup.enter)="addNetworkName();"
+                        (blur)="addNetworkName();">
+                    <span class="addNetPropsDiv">
+                        <button class="customBtn addNetProps" style="margin-left: 20px;" (click)="addNetProps()">Add Net
+                            Prop</button>
+                        <!-- <button class="customBtn addNetProps" style="margin-left: 20px;"
+                            (click)="showNetworkFlowFn()">Add
+                            Network
+                            Flow</button> -->
+                        <!-- <button *ngIf="!makingTemplateFile" class="customBtn addNetProps" style="margin-left: 20px;"
+                            (click)="makeTemplateFile()">Create Template File</button>
+                        <button *ngIf="makingTemplateFile" (click)="makeTemplateFile()" class="customBtn addNetProps"
+                            style="margin-left: 20px;">Create
+                            Other Files</button> -->
+                    </span>
+                </div>
+            </div>
+
+            <!-- Network Flow or Area -->
+            <div class="col4 pinkBG" *ngIf="showNetworkFlow">
+                <div style="padding: 10px;">
+                    <span style="margin-left: 10px;" class="mr10">Area: </span>
+                    <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="networkFlow"
+                        (change)="changeNetworkFlow();">
+                        <option value="">Select Option</option>
+                        <option value="{{item.name}}" *ngFor="let item of networkFlowData">{{item.name}}</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Line Spec -->
+            <div class="col4 pinkBG" *ngIf="showNetworkFlow">
+                <div style="padding: 10px;">
+                    <span style="margin-left: 10px;" class="mr10">LineSpec: </span>
+                    <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="lineSpec"
+                        (change)="changeLineSpec();">
+                        <option value="">Select Option</option>
+                        <option value="{{item}}" *ngFor="let item of lineSpecData">{{item}}</option>
+                    </select>
+                </div>
+            </div>
+            <!-- Template Spec -->
+            <div class="col4 pinkBG" *ngIf="showNetworkFlow">
+                <div style="padding: 10px;">
+                    <span style="margin-left: 10px;" class="mr10">Template Spec: </span>
+                    <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="tempSpec"
+                        (change)="changeTempSpec();">
+                        <option value="">Select Option</option>
+                        <option value="{{item}}" *ngFor="let item of tempSpecData">{{item}}</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col4 pinkBG" *ngIf="inputNetProps?.length">
+                <div style="margin: 0px 0px 10px 10px;" *ngFor="let inputField of inputNetProps; let index = index;">
+                    <input type="text" style="margin-right: 10px;" class="customForm2"
+                        (keyup.enter)="submitNetProps(index)" (blur)="submitNetProps(index)"
+                        [(ngModel)]="inputField.key" #keyInput [readOnly]="inputField.required" />
+                    <input type="text" class="customForm2" (keyup.enter)="submitNetProps(index)"
+                        (blur)="submitNetProps(index)" [(ngModel)]="inputField.value" />
+                    <i class="fa-solid fa-trash" *ngIf="!inputField.required" (click)="removeNetProps(index)"></i>
+                    <i style="margin-left: 10px;" class="fa-solid fa-magnifying-glass point glass"></i>
+                </div>
+            </div>
+            <!-- Nodes: -->
+            <div class="col4">
+                <div style="padding: 10px;">
+                    <label style="margin-right: 5px;">Nodes: </label>
+                    <button class="addBtn greenBG" style="margin-left: 20px;" (click)="addNode()">Add</button>
+                </div>
+            </div>
+            <div>
+                <div class="col4 greenBG" *ngIf="inputNodes?.length">
+                    <div style="margin: 10px 0px 10px 10px;"
+                        *ngFor="let inputField2 of inputNodes; let index1 = index;">
+                        <input type="text" [readonly]="!inputField2.editNode" style="margin-right: 10px;"
+                            class="customForm2" [(ngModel)]="inputField2.name" [attr.id]="'inputField-' + index1"
+                            (change)="submitNode(inputField2.name,index1)" />
+                        <button class="addBtn yellowBG" style="margin-left: 20px;" (click)="addNodeProps(index1);">Add
+                            Node
+                            Prop</button>
+                        <i style="margin-right: 10px;" class="fa-solid fa-trash" (click)="removeNode(index1)"></i>
+                        <i class="fa-solid fa-magnifying-glass point glass"></i>
+                        <div style="margin: 10px 0px 10px 10px;"
+                            *ngFor="let inputField of inputField2.nprops; let index = index;">
+                            <input #npropInput type="text" style="margin-right: 10px;" class="customForm2"
+                                (keyup.enter)="submitNodeProps(index,inputField2,index1)"
+                                (blur)="submitNodeProps(index,inputField2,index1)" [(ngModel)]="inputField.key"
+                                [readOnly]="inputField.required" />
+                            <!-- input type for other files -->
+                            <input type="text" class="customForm2"
+                                (keyup.enter)="submitNodeProps(index,inputField2,index1)"
+                                (blur)="submitNodeProps(index,inputField2,index1)" [(ngModel)]="inputField.value" />
+
+                            <!-- select dropdown for template file -->
+                            <!-- <span *ngIf="makingTemplateFile" class="form-check">
+                                <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="inputField.value"
+                                    (change)="submitNodeProps(index,inputField2,index1)">
+                                    <option value="">Select Option</option>
+                                    <option value="true">True</option>
+                                    <option value="false">False</option>
+                                </select>
+                            </span> -->
+                            <i class="fa-solid fa-trash" *ngIf="!inputField.required"
+                                (click)="removeNodeProps(index,index1)"></i>
+                            <i style="margin-left: 10px;" class="fa-solid fa-magnifying-glass point glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Links: -->
+            <div class="col4" *ngIf="makingTemplateFile == false">
+                <div style="padding: 10px;">
+                    <label style="margin-right: 9px;">Links: </label>
+                    <button class="addBtn blueBG" style="margin-left: 20px;" (click)="addLink()">Add</button>
+                </div>
+            </div>
+            <div class="col4 blueBG" *ngIf="inputLinks?.length">
+                <div style="margin: 10px 0px 10px 10px;" *ngFor="let inputField2 of inputLinks; let index1 = index;">
+                    <span class="c1">
+                        <span class="mr10 mb10">
+                            <span class="left">Left: </span>
+                            <select class="customSelect blueBG" name="leftnode" [(ngModel)]="inputField2.leftnode"
+                                (change)="changeType('leftnode',inputField2.leftnode,index1)">
+                                <option value="">Select Option</option>
+                                <option *ngFor="let item of json.network.nodes" [value]="item.name">{{item.name}}
+                                </option>
+                            </select>
+                        </span>
+
+                        <span class="mr10 mb10">
+                            <span class="right">Right: </span>
+                            <select class="customSelect blueBG" name="rightnode" [(ngModel)]="inputField2.rightnode"
+                                (change)="changeType('rightnode',inputField2.rightnode,index1)">
+                                <option value="">Select Option</option>
+                                <option *ngFor="let item of json.network.nodes" [value]="item.name">{{item.name}}
+                                </option>
+                            </select>
+                        </span>
+                    </span>
+
+                    <span class="c2">
+                        <span class="mr10 mb10">
+                            <span class="name">Name: </span>
+                            <input type="text" class="customForm3 blueBG"
+                                (keyup.enter)="submitLinkName(index1,inputField2.name)"
+                                (blur)="submitLinkName(index1,inputField2.name)" [readonly]="!inputField2.editName"
+                                [(ngModel)]="inputField2.name" />
+                        </span>
+
+                        <button class="addBtn yellowBG ml20" (click)="addLinkProps(index1);">Add
+                            Link Prop</button>
+                        <i style="margin-right: 10px;" class="fa-solid fa-trash" (click)="removeLink(index1)"></i>
+                        <i class="fa-solid fa-magnifying-glass point glass"></i>
+                    </span>
+
+                    <div style="margin: 10px 0px 10px 10px;"
+                        *ngFor="let inputField of inputField2.lprops; let index = index;">
+                        <input #linkpropInput type="text" style="margin-right: 10px;" class="customForm2"
+                            (keyup.enter)="submitLinkProps(index,index1)" (blur)="submitLinkProps(index,index1)"
+                            [(ngModel)]="inputField.key" [readOnly]="inputField.required" />
+                        <input type="text" class="customForm2" (keyup.enter)="submitLinkProps(index,index1)"
+                            (blur)="submitLinkProps(index,index1)" [(ngModel)]="inputField.value" />
+                        <i class="fa-solid fa-trash" *ngIf="!inputField.required"
+                            (click)="removeLinkProps(index,index1)"></i>
+                        <i style="margin-left: 10px;" class="fa-solid fa-magnifying-glass point glass"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="class2">
+        <div class="divClass1">
+            <p class="text-center heading1" style="padding-top: 5px;"> Network: </p>
+        </div>
+        <div style="margin-top: 25px; margin-bottom: 25px;">
+            <pre class="json-container">{{ json | json }}</pre>
+        </div>
+    </div>
+
+</div>

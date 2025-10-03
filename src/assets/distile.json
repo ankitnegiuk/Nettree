@@ -1,0 +1,428 @@
+{
+    "network": {
+        "name": "unet file",
+        "netprops": [
+            {
+                "NetworkKnownAs": "Network"
+            },
+            {
+                "NodeKnownAs": "Node"
+            },
+            {
+                "LinkKnownAs": "Link"
+            },
+            {
+                "version": "20200820 1200."
+            },
+            {
+                "Place": "Holder"
+            }
+        ],
+        "nodes": [
+            {
+                "name": "cold dirty : ðŸ˜€H20",
+                "nprops": [
+                    {
+                        "internalid": "0"
+                    },
+                    {
+                        "label": "cold dirty : ðŸ˜€H20"
+                    },
+                    {
+                        "Degree": "1"
+                    },
+                    {
+                        "emojis": "ðŸ˜€"
+                    },
+                    {
+                        "id": "0"
+                    },
+                    {
+                        "Name": "cold dirty : ðŸ˜€H20"
+                    }
+                ]
+            },
+            {
+                "name": "a1: Heat Water",
+                "nprops": [
+                    {
+                        "emojis": "ðŸ˜€"
+                    },
+                    {
+                        "internalid": "1"
+                    },
+                    {
+                        "hyperlink": "https://www.wallofcelebrities.com/celebrity/kathryn-harrold/pictures/kathryn-harrold_737513.html|Anchor"
+                    },
+                    {
+                        "label": "a1: Heat Water"
+                    },
+                    {
+                        "id": "1"
+                    },
+                    {
+                        "Name": "a1: Heat Water"
+                    },
+                    {
+                        "Degree": "3"
+                    }
+                ]
+            },
+            {
+                "name": "external: Heat",
+                "nprops": [
+                    {
+                        "label": "external: Heat"
+                    },
+                    {
+                        "internalid": "2"
+                    },
+                    {
+                        "Name": "external: Heat"
+                    },
+                    {
+                        "Degree": "1"
+                    },
+                    {
+                        "id": "2"
+                    }
+                ]
+            },
+            {
+                "name": "a2: Boil Water",
+                "nprops": [
+                    {
+                        "hyperlink": "http://localhost/prof.png|Anchor"
+                    },
+                    {
+                        "internalid": "3"
+                    },
+                    {
+                        "label": "a2: Boil Water"
+                    },
+                    {
+                        "id": "3"
+                    },
+                    {
+                        "Name": "a2: Boil Water"
+                    },
+                    {
+                        "Degree": "4"
+                    }
+                ]
+            },
+            {
+                "name": "a3: Condense Steam",
+                "nprops": [
+                    {
+                        "internalid": "4"
+                    },
+                    {
+                        "label": "a3: Condense Steam"
+                    },
+                    {
+                        "id": "4"
+                    },
+                    {
+                        "Name": "a3: Condense Steam"
+                    },
+                    {
+                        "Degree": "3"
+                    }
+                ]
+            },
+            {
+                "name": "a4: Drain Residue",
+                "nprops": [
+                    {
+                        "internalid": "5"
+                    },
+                    {
+                        "label": "a4: Drain Residue"
+                    },
+                    {
+                        "id": "5"
+                    },
+                    {
+                        "Name": "a4: Drain Residue"
+                    },
+                    {
+                        "Degree": "2"
+                    }
+                ]
+            },
+            {
+                "name": "pure: H20",
+                "nprops": [
+                    {
+                        "label": "pure: H20"
+                    },
+                    {
+                        "internalid": "6"
+                    },
+                    {
+                        "Name": "pure: H20"
+                    },
+                    {
+                        "Degree": "1"
+                    },
+                    {
+                        "id": "6"
+                    }
+                ]
+            },
+            {
+                "name": "discharge: Residue",
+                "nprops": [
+                    {
+                        "internalid": "7"
+                    },
+                    {
+                        "label": "discharge: Residue"
+                    },
+                    {
+                        "id": "7"
+                    },
+                    {
+                        "Name": "discharge: Residue"
+                    },
+                    {
+                        "Degree": "1"
+                    }
+                ]
+            }
+        ],
+        "links": [
+            {
+                "name": "cold dirty : ?H20-a1: Heat Water",
+                "leftnode": "cold dirty : ðŸ˜€H20",
+                "rightnode": "a1: Heat Water",
+                "lprops": [
+                    {
+                        "sourceinternal": "0"
+                    },
+                    {
+                        "emojis": "ðŸ˜€"
+                    },
+                    {
+                        "Relationship": "LINK"
+                    },
+                    {
+                        "weight": "1.0"
+                    },
+                    {
+                        "Name": "cold dirty : ?H20-a1: Heat Water"
+                    },
+                    {
+                        "id": "O"
+                    },
+                    {
+                        "linkinternalid": "0"
+                    },
+                    {
+                        "targetinternal": "1"
+                    }
+                ]
+            },
+            {
+                "name": "external: Heat-a2: Boil Water",
+                "leftnode": "external: Heat",
+                "rightnode": "a2: Boil Water",
+                "lprops": [
+                    {
+                        "weight": "1.0"
+                    },
+                    {
+                        "linkinternalid": "1"
+                    },
+                    {
+                        "targetinternal": "3"
+                    },
+                    {
+                        "sourceinternal": "2"
+                    },
+                    {
+                        "Relationship": "LINK"
+                    },
+                    {
+                        "Name": "external: Heat-a2: Boil Water"
+                    },
+                    {
+                        "label": "recovered heat"
+                    },
+                    {
+                        "id": "l"
+                    }
+                ]
+            },
+            {
+                "name": "a1: Heat Water-a2: Boil Water",
+                "leftnode": "a1: Heat Water",
+                "rightnode": "a2: Boil Water",
+                "lprops": [
+                    {
+                        "sourceinternal": "1"
+                    },
+                    {
+                        "Relationship": "LINK"
+                    },
+                    {
+                        "weight": "1.0"
+                    },
+                    {
+                        "Name": "a1: Heat Water-a2: Boil Water"
+                    },
+                    {
+                        "id": "2"
+                    },
+                    {
+                        "linkinternalid": "2"
+                    },
+                    {
+                        "targetinternal": "3"
+                    }
+                ]
+            },
+            {
+                "name": "a3: Condense Steam-a1: Heat Water",
+                "leftnode": "a3: Condense Steam",
+                "rightnode": "a1: Heat Water",
+                "lprops": [
+                    {
+                        "sourceinternal": "4"
+                    },
+                    {
+                        "Relationship": "LINK"
+                    },
+                    {
+                        "weight": "1.0"
+                    },
+                    {
+                        "Name": "a3: Condense Steam-a1: Heat Water"
+                    },
+                    {
+                        "id": "3"
+                    },
+                    {
+                        "linkinternalid": "3"
+                    },
+                    {
+                        "targetinternal": "1"
+                    }
+                ]
+            },
+            {
+                "name": "a2: Boil Water-a3: Condense Steam",
+                "leftnode": "a2: Boil Water",
+                "rightnode": "a3: Condense Steam",
+                "lprops": [
+                    {
+                        "sourceinternal": "3"
+                    },
+                    {
+                        "Relationship": "LINK"
+                    },
+                    {
+                        "weight": "1.0"
+                    },
+                    {
+                        "Name": "a2: Boil Water-a3: Condense Steam"
+                    },
+                    {
+                        "id": "4"
+                    },
+                    {
+                        "linkinternalid": "4"
+                    },
+                    {
+                        "targetinternal": "4"
+                    }
+                ]
+            },
+            {
+                "name": "a2: Boil Water-a4: Drain Residue",
+                "leftnode": "a2: Boil Water",
+                "rightnode": "a4: Drain Residue",
+                "lprops": [
+                    {
+                        "sourceinternal": "3"
+                    },
+                    {
+                        "Relationship": "LINK"
+                    },
+                    {
+                        "weight": "1.0"
+                    },
+                    {
+                        "Name": "a2: Boil Water-a4: Drain Residue"
+                    },
+                    {
+                        "id": "5"
+                    },
+                    {
+                        "linkinternalid": "5"
+                    },
+                    {
+                        "targetinternal": "5"
+                    }
+                ]
+            },
+            {
+                "name": "a3: Condense Steam-pure: H20",
+                "leftnode": "a3: Condense Steam",
+                "rightnode": "pure: H20",
+                "lprops": [
+                    {
+                        "sourceinternal": "4"
+                    },
+                    {
+                        "Relationship": "LINK"
+                    },
+                    {
+                        "weight": "1.0"
+                    },
+                    {
+                        "Name": "a3: Condense Steam-pure: H20"
+                    },
+                    {
+                        "id": "6"
+                    },
+                    {
+                        "linkinternalid": "6"
+                    },
+                    {
+                        "targetinternal": "6"
+                    }
+                ]
+            },
+            {
+                "name": "a4: Drain Residue-discharge: Residue",
+                "leftnode": "a4: Drain Residue",
+                "rightnode": "discharge: Residue",
+                "lprops": [
+                    {
+                        "sourceinternal": "5"
+                    },
+                    {
+                        "Relationship": "LINK"
+                    },
+                    {
+                        "weight": "1.0"
+                    },
+                    {
+                        "Name": "a4: Drain Residue-discharge: Residue"
+                    },
+                    {
+                        "id": "7"
+                    },
+                    {
+                        "linkinternalid": "7"
+                    },
+                    {
+                        "targetinternal": "7"
+                    }
+                ]
+            }
+        ]
+    }
+}

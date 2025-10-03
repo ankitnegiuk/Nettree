@@ -1,0 +1,182 @@
+<div class="custom-container">
+    <div class="class1">
+        <div class="divClass1">
+            <p class="text-center heading1" style="padding-top: 5px;"> Make Structure </p>
+        </div>
+        <!-- Network Flow or Area -->
+        <div class="col4">
+            <div style="padding: 10px;">
+                <span style="margin-left: 10px;" class="mr10">Area: </span>
+                <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="networkFlow"
+                    (change)="changeNetworkFlow();">
+                    <option value="">Select Option</option>
+                    <option value="{{item.name}}" *ngFor="let item of networkFlowData">{{item.name}}</option>
+                </select>
+            </div>
+        </div>
+        <!-- Line Spec -->
+        <div class="col4">
+            <div style="padding: 10px;">
+                <span style="margin-left: 10px;" class="mr10">LineSpec: </span>
+                <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="lineSpec"
+                    (change)="changeLineSpec();">
+                    <option value="">Select Option</option>
+                    <option value="{{item}}" *ngFor="let item of lineSpecData">{{item}}</option>
+                </select>
+            </div>
+        </div>
+        <!-- Template Spec -->
+        <div class="col4">
+            <div style="padding: 10px;">
+                <span style="margin-left: 10px;" class="mr10">Template Spec: </span>
+                <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="tempSpec"
+                    (change)="changeTempSpec();">
+                    <option value="">Select Option</option>
+                    <option value="{{item}}" *ngFor="let item of tempSpecData">{{item}}</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Nodes -->
+        <div class="templateNames" *ngFor="let node of nodesData; let index2 = index;">
+            <div style="margin-left: 20px; margin-top: 10px;">
+                <div class="mbox dot-container">
+                    <div class="menuBox">
+                        <span class="dot-container point"><i #multipleDots class="multipleDots fa-solid fa-bars"
+                                [matMenuTriggerFor]="menu"></i></span>
+                    </div>
+                    <mat-menu #menu="matMenu">
+                        <!-- for first node -->
+                        <div *ngIf="index2 == 0">
+                            <button mat-menu-item (click)="makeLink(node.name,'below',index2);">Link
+                                Out</button>
+                            <button mat-menu-item (click)="makeLink(node.name,'above',index2);">Link
+                                In</button>
+                        </div>
+
+                        <!-- for other nodes -->
+                        <div *ngIf="index2 > 0">
+                            <button mat-menu-item (click)="makeLink(node.name,'above',index2);">Link
+                                Out</button>
+                            <button mat-menu-item (click)="makeLink(node.name,'below',index2);">Link
+                                In</button>
+                        </div>
+
+                        <button mat-menu-item (click)="addnprop(index2,node.name);">Add nprop</button>
+                    </mat-menu>
+                    <div>
+                        <i class="fa-solid fa-circle dot"></i>
+                        <span style="margin-right: 10px;">{{ node.name }}</span>
+                        <i *ngIf="node?.nprops?.length || node?.link?.length"
+                            class="fa-solid fa-caret-down downArrow point"
+                            [ngClass]="{'rotateUp':node.showNpropsList,'rotateDown':!node.showNpropsList}"
+                            (click)="toggleNpropsList(node)"></i>
+                        <div class="npropsList" *ngIf="node.showNpropsList">
+                            <table style="margin-left: 30px;" *ngIf="node?.nprops?.length">
+                                <tr>nprops :</tr>
+                                <tr *ngFor="let data of node.nprops">
+                                    <td>{{ getItemKeyValue(data)[0].key }}</td>:
+                                    <td>{{ getItemKeyValue(data)[0].value }}</td>
+                                </tr>
+                            </table>
+                            <table style="margin-left: 30px;" *ngIf="node?.link?.length">
+                                <tr>Links :</tr>
+                                <tr *ngFor="let data2 of node.link">
+                                    <td>{{data2.from}} {{data2.arrow}} {{data2.to}}</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="center"><button class="addFirstLayerBtn greenBG" (click)="addNode()">Add Node</button></div>
+    </div>
+    <div class="class1">
+        <div class="divClass">
+            <p class="text-center heading1" style="padding-top: 5px;"> NetTree™ </p>
+        </div>
+        <div class="mainClass">
+            <div *ngIf="upperArr">
+                <div class="upperDiv" *ngFor="let a of upperArr; let index = index;">
+                    <div *ngIf="!a.hidden">
+                        <span *ngFor="let ins of getArr(a.spaces,maxLoop)" class="aboveTree">
+                            <span *ngIf="checkLineConnect(a,index,upperArr,ins)">
+                                <div class="linenotationclass">│</div>
+                            </span>
+                            <span *ngIf="!checkLineConnect(a,index,upperArr,ins)">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                        </span>
+                        <span [ngClass]="{ 'aboveTree': a.type == 'above' }">
+                            <span *ngIf="checksubnode(a,upperArr,index)">
+                                <div class="expandclass linenotationclass" (click)="expandClick(index,'above')">
+                                    <span *ngIf="a.isExpand">-</span>
+                                    <span *ngIf="!a.isExpand">+</span>
+                                </div>
+                            </span>
+                            <span *ngIf="!checksubnode(a,upperArr,index)">
+                                <div class="linenotationclass">
+                                    {{getLinkLine(a,upperArr,a.type,index)}}</div>
+                            </span>
+                        </span>
+
+                        <span class="aboveTree" *ngIf="a.type == 'above'">
+                            < {{checkExtended(a) ? '^' :''}} <span class="">≡
+                        </span>
+                        <span>{{a.leftnode}} ->
+                            {{getLabel(a)}} ({{a.rightnode}})</span>
+
+                        <span></span>
+                        </span>
+                        <span *ngIf="a.type == 'below'"> {{checkExtended(a) ? '^' :''}}
+                            <span class="">≡ </span>
+
+                            <span>{{a.rightnode}} <- {{getLabel(a)}} ({{a.leftnode}})</span>
+                            </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="centerDiv" *ngIf="startpoint">
+                <span class="">> ≡</span> {{startpoint}}<br>
+            </div>
+
+            <div *ngIf="lowerArr">
+                <div class="lowerDiv" *ngFor="let a of lowerArr; let index = index;">
+                    <div *ngIf="!a.hidden">
+                        <span *ngFor="let ins of getArr(a.spaces,maxLoop)">
+                            <span *ngIf="checkLineConnect(a,index,lowerArr,ins)">
+                                <div class="linenotationclass">│</div>
+                            </span>
+                            <span *ngIf="!checkLineConnect(a,index,lowerArr,ins)">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                        </span>
+                        <span [ngClass]="{ 'aboveTree': a.type == 'above' }">
+                            <span *ngIf="checksubnode(a,lowerArr,index)">
+                                <div class="expandclass linenotationclass" (click)="expandClick(index,'lower')">
+                                    <span *ngIf="a.isExpand">-</span>
+                                    <span *ngIf="!a.isExpand">+</span>
+                                </div>
+                            </span>
+                            <span *ngIf="!checksubnode(a,lowerArr,index)">
+                                <div class="linenotationclass">
+                                    {{getLinkLine(a,lowerArr,a.type,index)}}</div>
+                            </span>
+                        </span>
+
+                        <span class="aboveTree" *ngIf="a.type == 'above' ">
+                            < {{checkExtended(a) ? '^' :''}} <span class="">≡
+                        </span>
+
+                        <span>{{a.leftnode}} ->
+                            {{getLabel(a)}} ({{a.rightnode}})</span>
+                        </span>
+                        <span *ngIf="a.type == 'below'"> {{checkExtended(a) ? '^' :''}}
+                            <span class="">≡ </span>
+
+                            <span>{{a.rightnode}} <- {{getLabel(a)}} ({{a.leftnode}})</span>
+                            </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,222 @@
+{
+  "network": {
+    "name": "carboncycle",
+    "netprops": [
+      {
+        "filename": "carboncycle.unet"
+      },
+      {
+        "control": "default.cnet"
+      },
+      {
+        "NetworkKnownAs": "Network"
+      },
+      {
+        "NodeKnownAs": "Node"
+      },
+      {
+        "LinkKnownAs": "Link"
+      },
+      {
+        "version": "20201015 0900."
+      },
+      {
+        "Place": "Holder"
+      },
+      {
+        "networkFlow": ""
+      }
+    ],
+    "nodes": [
+      {
+        "name": "animals",
+        "nprops": [
+          {
+            "name": "animals"
+          },
+          {
+            "label": "Animals"
+          }
+        ]
+      },
+      {
+        "name": "co2",
+        "nprops": [
+          {
+            "name": "co2"
+          },
+          {
+            "label": "CO2 in air and water"
+          }
+        ]
+      },
+      {
+        "name": "decay",
+        "nprops": [
+          {
+            "name": "decay"
+          },
+          {
+            "label": "Decay"
+          }
+        ]
+      },
+      {
+        "name": "fuel",
+        "nprops": [
+          {
+            "name": "fuel"
+          },
+          {
+            "label": "Fuel"
+          }
+        ]
+      },
+      {
+        "name": "greenplants",
+        "nprops": [
+          {
+            "name": "greenplants"
+          },
+          {
+            "label": "Green Plants"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "name": "animals-co2",
+        "leftnode": "animals",
+        "rightnode": "co2",
+        "lprops": [
+          {
+            "name": "animals-co2"
+          },
+          {
+            "taillabel": "Metabolism"
+          },
+          {
+            "label": "Metabolism"
+          }
+        ]
+      },
+      {
+        "name": "animals-decay",
+        "leftnode": "animals",
+        "rightnode": "decay",
+        "lprops": [
+          {
+            "name": "animals-decay"
+          },
+          {
+            "taillabel": "Die"
+          },
+          {
+            "label": "Die"
+          }
+        ]
+      },
+      {
+        "name": "co2-greenplants",
+        "leftnode": "co2",
+        "rightnode": "greenplants",
+        "lprops": [
+          {
+            "label": "Photosynthesis"
+          },
+          {
+            "name": "co2-greenplants"
+          }
+        ]
+      },
+      {
+        "name": "decay-co2",
+        "leftnode": "decay",
+        "rightnode": "co2",
+        "lprops": [
+          {
+            "name": "decay-co2"
+          },
+          {
+            "label": "Releases"
+          }
+        ]
+      },
+      {
+        "name": "fuel-co2",
+        "leftnode": "fuel",
+        "rightnode": "co2",
+        "lprops": [
+          {
+            "name": "fuel-co2"
+          },
+          {
+            "taillabel": "Combustion"
+          },
+          {
+            "label": "Combustion"
+          }
+        ]
+      },
+      {
+        "name": "greenplants-animals",
+        "leftnode": "greenplants",
+        "rightnode": "animals",
+        "lprops": [
+          {
+            "name": "greenplants-animals"
+          },
+          {
+            "label": "Food"
+          }
+        ]
+      },
+      {
+        "name": "greenplants-co2",
+        "leftnode": "greenplants",
+        "rightnode": "co2",
+        "lprops": [
+          {
+            "taillabel": "Metabolism"
+          },
+          {
+            "label": "Metabolism"
+          },
+          {
+            "name": "greenplants-co2"
+          }
+        ]
+      },
+      {
+        "name": "greenplants-decay",
+        "leftnode": "greenplants",
+        "rightnode": "decay",
+        "lprops": [
+          {
+            "name": "greenplants-decay"
+          },
+          {
+            "taillabel": "Die"
+          },
+          {
+            "label": "Die"
+          }
+        ]
+      },
+      {
+        "name": "greenplants-fuel",
+        "leftnode": "greenplants",
+        "rightnode": "fuel",
+        "lprops": [
+          {
+            "name": "greenplants-fuel"
+          },
+          {
+            "label": "Provide"
+          }
+        ]
+      }
+    ]
+  }
+}

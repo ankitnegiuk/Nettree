@@ -1,0 +1,201 @@
+.mainClass {
+    padding    : 10px;
+    overflow-x : auto;
+    overflow-y : hidden;
+    white-space: nowrap;
+}
+
+.upperDiv {
+    padding-left: 15px;
+}
+
+.aboveTree {
+    color: blue;
+}
+
+.lowerDiv {
+    padding-left: 15px;
+}
+
+.dropdown {
+    margin-top: 27px;
+}
+
+.externalFile {
+    text-align: right;
+}
+
+.class1 {
+    border    : 5px double;
+    padding   : 0px;
+    // width  : 50%;
+}
+
+.class2 {
+    border : 5px double;
+    padding: 0px;
+    width  : 50%;
+}
+
+.heading {
+    margin-bottom: 0px;
+    font-size    : 22px;
+    font-weight  : 700;
+    font-family  : auto;
+    margin-top   : -25px;
+}
+
+.heading1 {
+    font-size  : 22px;
+    font-weight: 700;
+    font-family: auto;
+    margin     : 0px;
+}
+
+.divClass {
+    background-color: #b9c8ff;
+    border-bottom   : 5px double;
+    height          : 40px;
+    text-align      : center;
+}
+
+.divClass1 {
+    background-color: #b9ffc8;
+    border-bottom   : 5px double;
+    height          : 40px;
+    text-align      : center;
+}
+
+.divClass2 {
+    background-color: #e0ffff;
+    border-bottom   : 5px double;
+    height          : 40px;
+    text-align      : center;
+}
+
+.cross {
+    float       : right;
+    margin-top  : 10px;
+    margin-right: 10px;
+    cursor      : pointer;
+}
+
+.img {
+    margin-top : 13px;
+    margin-left: 100px;
+}
+
+.baseClass {
+    // padding      : 20px;
+    // padding-left : 35px;
+    // padding-right: 35px;
+    padding-top   : 30px;
+    // display    : -webkit-box;
+    display       : flex;
+}
+
+.uploadBtn {
+    background-color: #b9ffc8;
+    border          : 1px solid #b9ffc8;
+    cursor          : pointer;
+    border-radius   : 0.3rem;
+    font-size       : 18px;
+    padding         : 1rem;
+}
+
+.uploadBtn:hover {
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.expandclass {
+    background: #f5f2a9;
+    text-align: center;
+    display   : table-cell;
+    cursor    : pointer;
+}
+
+.linenotationclass {
+    width  : 16px;
+    height : 18.5px;
+    display: table-cell;
+}
+
+
+
+.chooseFile {
+    display         : inline-block;
+    background-color: #b9c8ff;
+    padding         : 1rem;
+    border-radius   : 0.3rem;
+    cursor          : pointer;
+    margin-top      : 1rem;
+    margin-right    : 15px;
+    font-size       : 18px;
+}
+
+.custom-container {
+    padding-top             : 30px;
+    display                 : grid;
+    grid-template-columns   : repeat(2, 1fr); //Two columns per row
+    // gap                  : 10px; //Adjust the gap between divs as needed
+}
+
+.col4 {
+    display: block !important;
+}
+
+.customForm2 {
+    width: 220px !important;
+}
+
+.marginTopBtm {
+    margin-top   : 25px;
+    margin-bottom: 25px;
+}
+
+/* width */
+::-webkit-scrollbar {
+    width : 10px !important;
+    height: 10px !important;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background   : rgba(99, 99, 99, 0.2);
+    border-radius: 10px;
+}
+
+@media screen and (max-width:768px) {
+    .class2 {
+        width      : 100%;
+        margin-top : 20px;
+        border-left: 5px double !important;
+    }
+
+    .row1 {
+        width        : 100% !important;
+        margin-bottom: 20px !important;
+        text-align   : center !important;
+    }
+
+    .row2 {
+        width        : 100% !important;
+        margin-bottom: 10px !important;
+        text-align   : center !important;
+    }
+
+    .externalFile {
+        text-align: center;
+    }
+
+    .baseClass {
+        display: block;
+    }
+}
+
+/* Media query for responsiveness */
+@media (max-width: 822px) {
+    .custom-container {
+        grid-template-columns: repeat(1, 1fr); //One column per row on smaller screens
+    }
+}

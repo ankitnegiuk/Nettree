@@ -1,0 +1,82 @@
+{
+    "network": {
+        "name": "AreaList",
+        "netprops": [
+            {
+               "comment": "Specifies List use of NetTree."
+            },
+            {
+               "Area": "Lists"
+            },
+            {
+               "NetworkKnownAs": "Lists"
+            },
+            {
+               "NodeKnownAs": "Item"
+            },
+            {
+               "LinkKnownAs": "Link"
+            },
+            {
+               "version": "20231101"
+            },
+            {
+               "linespec": "listlinespec.unet"
+            }, 
+            {
+               "filename": "AreaList.unet"
+            }
+            ],
+        "nodes": [
+            {
+                "name": "requiredNetprops",
+                "nprops": [
+                    {
+                        "NetworkKnownAs": "List"
+                    },
+                    {
+                        "NodeKnownAs": "Item"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    },
+                    {
+                        "version": ""
+                    }
+                ]
+            },
+            {
+                "name": "optionalNetprops",
+                "nprops": [
+                    {
+                        "NetPropsKnownAs": "Listprops"
+                    },
+                    {
+                        "NodePropsKnownAs": "Itemprops"
+                    },
+                    {
+                        "LinkPropsKnownAs": "LinkProps"
+                    }
+                ]
+            },
+            {
+                "name": "requiredNprops",
+                "nprops": []
+            },
+            {
+                "name": "optionalNprops",
+                "nprops": [
+                    {"etc": ""}
+                ]
+            },
+            {
+                "name": "requiredLprops",
+                "nprops": []
+            },
+            {
+                "name": "optionalLprops",
+                "nprops": []
+            }
+        ]
+    }
+}

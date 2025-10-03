@@ -1,0 +1,49 @@
+<div class="boxSize" id="style-1" style="padding: 25px;" *ngIf="type != 'KnownNav'">
+    <div class="cross" (click)="closePopUP();"><i class="fa-solid fa-xmark"></i></div>
+    <div style="margin-bottom: 16px;text-align: center;font-size:30px">Add Node</div>
+    <div *ngFor="let inputField2 of inputNodes; let index1 = index;">
+        <input type="text" [readonly]="!inputField2.editNode" style="margin-right: 10px;margin-bottom: 10px;"
+            class="customForm2" placeholder="Enter Node Name" [(ngModel)]="inputField2.name"
+            [attr.id]="'inputField-' + index1" (change)="submitNode(inputField2.name,index1)" />
+        <i *ngIf="index1 != 0" style="margin-right: 10px;" class="fa-solid fa-trash" (click)="removeNode(index1)"></i>
+    </div>
+    <div class="button-container">
+        <button class="greenBG customBtn" (click)="addNode()">Add</button>
+        <button class="greenBG customBtn" (click)="closeDialog()">Submit</button>
+    </div>
+</div>
+
+
+<div class="boxSize" id="style-1" style="padding: 25px;" *ngIf="type == 'KnownNav'">
+    <div class="cross" (click)="closePopUP();"><i class="fa-solid fa-xmark"></i></div>
+    <div style="margin-bottom: 16px;text-align: center;font-size:30px">Add Node</div>
+    <div *ngFor="let inputField2 of inputNodes; let index1 = index;">
+        <div style="text-align: center;" *ngFor="let links  of links; let ind = index">
+            <div style="text-align: center" class="linkk" *ngIf="inputField2.name == links.to">
+                {{links.from}} {{links.arrow}} {{links.to}}
+                <div style="float: right;margin-right: 5px;  cursor: pointer;"><i (click)="changeLink(ind)"
+                        class="fa-solid fa-right-left"></i></div>
+            </div>
+        </div>
+
+        <!-- for other pages knownNav -->
+        <input *ngIf="type != 'KnownNav'" type="text" [readonly]="!inputField2.editNode"
+            style="margin-right: 10px;margin-bottom: 10px;" class="customForm2" placeholder="Enter Node Name"
+            [(ngModel)]="inputField2.name" [attr.id]="'inputField-' + index1"
+            (change)="submitNode(inputField2.name,index1)" />
+
+        <!-- for knownNav -->
+        <input *ngIf="type == 'KnownNav'" (keyup)="addLink()" type="text" [readonly]="!inputField2.editNode"
+            style="margin-right: 10px;margin-bottom: 10px;" class="customForm2" placeholder="Enter Node Name"
+            [(ngModel)]="inputField2.name" [attr.id]="'inputField-' + index1"
+            (change)="submitNode(inputField2.name,index1)" />
+
+        <i *ngIf="index1 != 0" style="margin-right: 10px; cursor:pointer" class="fa-solid fa-trash"
+            (click)="removeNode(index1)"></i>
+
+    </div>
+    <div class="button-container">
+        <button class="greenBG customBtn" (click)="addNode()">Add</button>
+        <button class="greenBG customBtn" (click)="closeDialog()">Submit</button>
+    </div>
+</div>

@@ -1,0 +1,168 @@
+<div class="pinkBG boxSize" id="style-1"
+    *ngIf="property == false && navbarAddNetwork == false && deleteNetworkAndReadOnly == false">
+    <div *ngIf="update == true" class="cross" (click)="closePopUP();"><i class="fa-solid fa-xmark"></i></div>
+    <div *ngIf="update == false" style="padding-top:16px;margin-bottom: 16px;text-align: center;font-size:30px">Add
+        Network</div>
+    <div *ngIf="update == true" style="padding-top:16px;margin-bottom: 16px;text-align: center;font-size:30px">Update
+        Network</div>
+    <!-- Network Name:  -->
+    <div class="col4 pinkBG">
+        <div style="padding: 10px;">
+            <label style="margin-right: 5px;">Network Name: </label>
+            <input type="text" class="customForm" [(ngModel)]="networkName" (keyup.enter)="addNetworkName();"
+                (blur)="addNetworkName();">
+            <span class="addNetPropsDiv">
+                <button class="customBtn addNetProps" style="margin-left: 20px;" (click)="addNetProps()">Add Net
+                    Prop</button>
+            </span>
+        </div>
+    </div>
+
+    <!-- Network Flow or Area -->
+    <div class="col4 pinkBG" *ngIf="showNetworkFlow">
+        <div style="padding: 10px;">
+            <span style="margin-left: 10px;" class="mr10">Area: </span>
+            <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="networkFlow"
+                (change)="changeNetworkFlow();">
+                <option value="">Select Option</option>
+                <option value="{{item.name}}" *ngFor="let item of networkFlowData">{{item.name}}</option>
+            </select>
+        </div>
+    </div>
+    <!-- Line Spec -->
+    <!-- <div class="col4 pinkBG" *ngIf="showNetworkFlow">
+        <div style="padding: 10px;">
+            <span style="margin-left: 10px;" class="mr10">LineSpec: </span>
+            <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="lineSpec"
+                (change)="changeLineSpec();">
+                <option value="">Select Option</option>
+                <option value="{{item}}" *ngFor="let item of lineSpecData">{{item}}</option>
+            </select>
+        </div>
+    </div> -->
+    <!-- Template Spec -->
+    <div class="col4 pinkBG" *ngIf="showNetworkFlow && !update">
+        <div style="padding: 10px;">
+            <span style="margin-left: 10px;" class="mr10">Template Spec: </span>
+            <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="tempSpec"
+                (change)="changeTempSpec();">
+                <option value="">Select Option</option>
+                <option value="{{item}}" *ngFor="let item of tempSpecData">{{item}}</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Default Alternate View -->
+    <div class="col4 pinkBG">
+        <div style="padding: 10px;">
+            <span style="margin-left: 10px;" class="mr10">Default Alternate View: </span>
+            <select class="customSelect yellowBG" name="networkFlow" [(ngModel)]="defaultAlternateView"
+                (change)="changeDefaultAlternateView();">
+                <option value="">Select Option</option>
+                <option value="Network File" [selected]="defaultAlternateView == 'Network File'">Network File</option>
+                <option value="Mermaid" [selected]="defaultAlternateView == 'Mermaid'">Mermaid</option>
+                <option value="Graphviz" [selected]="defaultAlternateView == 'Graphviz'">Graphviz</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="col4 pinkBG" *ngIf="inputNetProps?.length">
+        <div style="margin: 0px 0px 10px 10px;" *ngFor="let inputField of inputNetProps; let index = index;">
+            <input type="text" style="margin-right: 10px;" class="customForm2" (keyup.enter)="submitNetProps(index)"
+                (blur)="submitNetProps(index)" [(ngModel)]="inputField.key" #keyInput
+                [readOnly]="inputField.required || (inputField.key == 'NetworkKnownAs' || inputField.key == 'NodeKnownAs'  || inputField.key == 'LinkKnownAs')" />
+            <input type="text" class="customForm2" (keyup.enter)="submitNetProps(index)" (blur)="submitNetProps(index)"
+                [(ngModel)]="inputField.value" />
+            <i class="fa-solid fa-trash"
+                *ngIf="!inputField.required && inputField.key != 'NetworkKnownAs' && inputField.key != 'NodeKnownAs'  && inputField.key != 'LinkKnownAs'"
+                (click)="removeNetProps(index)"></i>
+            <!-- <i style="margin-left: 10px;" class="fa-solid fa-magnifying-glass point glass"></i> -->
+        </div>
+    </div>
+    <div style="text-align: center;padding-bottom: 16px;">
+        <button class="greenBG customBtn" (click)="closeDialog()">Submit</button>
+    </div>
+</div>
+
+<div class="boxSize" id="style-1" *ngIf="property == true">
+    <!-- Update Property Name:  -->
+    <div class="col4 pinkBG" *ngIf="propertyDetails.action == 'editProperty'">
+        <div style="padding: 10px;">
+            <div class="cross" (click)="closePopUP();"><i class="fa-solid fa-xmark"></i></div>
+            <label style="margin-right: 5px;">Update Property Name: </label>
+            <input style="margin-right: 5px;" type="text" class="customForm" readOnly [(ngModel)]="propertyKey">
+            <input type="text" class="customForm" [(ngModel)]="propertyVal">
+            <button class="customBtn addNetProps" style="margin-left: 20px;" (click)="updateProperty()">Update</button>
+        </div>
+    </div>
+    <!-- Add Property Name:  -->
+    <div class="col4 pinkBG" *ngIf="propertyDetails.action == 'addProperty'">
+        <div style="padding: 10px;">
+            <div class="cross" (click)="closePopUP();"><i class="fa-solid fa-xmark"></i></div>
+            <label style="margin-right: 5px;">Add Property Name: </label>
+            <input style="margin-right: 5px;" type="text" class="customForm" [(ngModel)]="propertyKey">
+            <input type="text" class="customForm" [(ngModel)]="propertyVal">
+            <button class="customBtn addNetProps" style="margin-left: 20px;"
+                (click)="addProperty('submit')">Add</button>
+            <button class="customBtn addNetProps" style="margin-left: 20px;"
+                (click)="addProperty('cancel')">Cancel</button>
+        </div>
+    </div>
+    <!-- Delete Property Name:  -->
+    <div class="col4 pinkBG" *ngIf="propertyDetails.action == 'deleteProperty'">
+        <div style="padding: 10px;">
+            <div style="padding-top:16px;margin-bottom: 16px;text-align: center;font-size:30px">Are you sure you want to
+                delete this property</div>
+            <input style="margin-right: 5px;" type="text" readonly class="customForm" [(ngModel)]="propertyKey">
+            <input type="text" class="customForm" readonly [(ngModel)]="propertyVal">
+            <button class="customBtn addNetProps" style="margin-left: 20px;"
+                (click)="deleteProperty('yes')">Yes</button>
+            <button class="customBtn addNetProps" style="margin-left: 20px;"
+                (click)="deleteProperty('cancel')">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<!-- this div only show when user send addNetwork , editNetwork and deleteNetwork cmd from navbar -->
+<div class="pinkBG boxSize" id="style-1" *ngIf="navbarAddNetwork == true">
+    <div class="cross" (click)="closePopUP();"><i class="fa-solid fa-xmark"></i></div>
+    <div style="padding-top:16px;margin-bottom: 16px;text-align: center;font-size:30px">Add netProp</div>
+    <div class="col4 pinkBG" *ngIf="inputNetProps?.length">
+        <div style="margin: 0px 0px 10px 10px;" *ngFor="let inputField of inputNetProps; let index = index;">
+            <input type="text" style="margin-right: 10px;" class="customForm2"
+                (keyup.enter)="submitNavbarNetworkProps(index)" (blur)="submitNavbarNetworkProps(index)"
+                [(ngModel)]="inputField.key" #keyInput [readOnly]="inputField.required" />
+            <input type="text" class="customForm2" (keyup.enter)="submitNavbarNetworkProps(index)"
+                (blur)="submitNavbarNetworkProps(index)" [(ngModel)]="inputField.value" />
+            <i class="fa-solid fa-trash"
+                *ngIf="!inputField.required && inputField.key != 'NetworkKnownAs' && inputField.key != 'NodeKnownAs'  && inputField.key != 'LinkKnownAs'"
+                (click)="removeNetProps(index)"></i>
+            <!-- <i style="margin-left: 10px;" class="fa-solid fa-magnifying-glass point glass"></i> -->
+        </div>
+        <button class="customBtn addNetProps greenBG" style="margin-left: 20px;"
+            (click)="submitAddedProperty()">Submit</button>
+    </div>
+</div>
+
+<!-- when user delete network propety from menu -->
+<div class="pinkBG boxSize" id="style-1" *ngIf="deleteNetworkAndReadOnly">
+    <div class="cross" (click)="closePopUP();"><i class="fa-solid fa-xmark"></i></div>
+    <div style="padding-top:16px;margin-bottom: 16px;text-align: center;font-size:30px">Delete
+        Network Property</div>
+    <div class="col4 pinkBG" *ngIf="inputNetProps?.length">
+        <div style="margin: 0px 0px 10px 10px;" *ngFor="let inputField of inputNetProps; let index = index;">
+            <input [readOnly]="deleteNetworkAndReadOnly" type="text" style="margin-right: 10px;" class="customForm2"
+                (keyup.enter)="submitNetProps(index)" (blur)="submitNetProps(index)" [(ngModel)]="inputField.key"
+                #keyInput />
+            <input [readOnly]="deleteNetworkAndReadOnly" type="text" class="customForm2"
+                (keyup.enter)="submitNetProps(index)" (blur)="submitNetProps(index)" [(ngModel)]="inputField.value" />
+            <i class="fa-solid fa-trash"
+                *ngIf="!inputField.required && inputField.key != 'NetworkKnownAs' && inputField.key != 'NodeKnownAs'  && inputField.key != 'LinkKnownAs'"
+                (click)="removeNetProps(index)"></i>
+            <!-- <i style="margin-left: 10px;" class="fa-solid fa-magnifying-glass point glass"></i> -->
+        </div>
+    </div>
+    <div style="text-align: center;padding-bottom: 16px;">
+        <button class="greenBG customBtn" (click)="closeDialog()">Submit</button>
+    </div>
+</div>

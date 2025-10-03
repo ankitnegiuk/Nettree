@@ -1,0 +1,243 @@
+{
+  "network": {
+    "name": "nettree unet file",
+    "netprops": [
+      {
+        "NetworkKnownAs": "Network"
+      },
+      {
+        "NodeKnownAs": "Node"
+      },
+      {
+        "LinkKnownAs": "Link"
+      },
+      {
+        "version": "20330919 1406."
+      },
+      {
+        "template": "nettree"
+      },
+      {
+        "networkFlow": ""
+      }
+    ],
+    "nodes": [
+      {
+        "name": "Link",
+        "nprops": [
+          {
+            "color": "orange"
+          },
+          {
+            "Name": "Link"
+          },
+          {
+            "style": "filled"
+          },
+          {
+            "label": "Link"
+          }
+        ]
+      },
+      {
+        "name": "LProp",
+        "nprops": [
+          {
+            "label": "LinkProp"
+          },
+          {
+            "color": "orange"
+          },
+          {
+            "Name": "LProp"
+          },
+          {
+            "style": "filled"
+          }
+        ]
+      },
+      {
+        "name": "Node",
+        "nprops": [
+          {
+            "color": "yellow"
+          },
+          {
+            "Name": "Node"
+          },
+          {
+            "style": "filled"
+          },
+          {
+            "label": "Node"
+          }
+        ]
+      },
+      {
+        "name": "NProp",
+        "nprops": [
+          {
+            "label": "NodeProp"
+          },
+          {
+            "color": "yellow"
+          },
+          {
+            "Name": "NProp"
+          },
+          {
+            "style": "filled"
+          }
+        ]
+      },
+      {
+        "name": "Net",
+        "nprops": [
+          {
+            "color": "lightblue"
+          },
+          {
+            "Name": "Net"
+          },
+          {
+            "style": "filled"
+          },
+          {
+            "label": "Net"
+          }
+        ]
+      },
+      {
+        "name": "NetProp",
+        "nprops": [
+          {
+            "label": "NetProp"
+          },
+          {
+            "color": "lightblue"
+          },
+          {
+            "Name": "NetProp"
+          },
+          {
+            "style": "filled"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "name": "L-LP",
+        "leftnode": "Link",
+        "rightnode": "LProp",
+        "lprops": [
+          {
+            "Name": "L-LP"
+          },
+          {
+            "label": "L-LP"
+          },
+          {
+            "fontsize": "10"
+          }
+        ]
+      },
+      {
+        "name": "L-N",
+        "leftnode": "Link",
+        "rightnode": "Node",
+        "lprops": [
+          {
+            "Name": "L-N"
+          },
+          {
+            "label": "right"
+          },
+          {
+            "fontsize": "10"
+          }
+        ]
+      },
+      {
+        "name": "N-L",
+        "leftnode": "Node",
+        "rightnode": "Link",
+        "lprops": [
+          {
+            "Name": "N-L"
+          },
+          {
+            "label": "left"
+          },
+          {
+            "fontsize": "10"
+          }
+        ]
+      },
+      {
+        "name": "N-NP",
+        "leftnode": "Node",
+        "rightnode": "NProp",
+        "lprops": [
+          {
+            "Name": "N-NP"
+          },
+          {
+            "label": "N-NP"
+          },
+          {
+            "fontsize": "10"
+          }
+        ]
+      },
+      {
+        "name": "Net-L",
+        "leftnode": "Net",
+        "rightnode": "Link",
+        "lprops": [
+          {
+            "fontsize": "10"
+          },
+          {
+            "Name": "Net-L"
+          },
+          {
+            "label": "Net-L"
+          }
+        ]
+      },
+      {
+        "name": "Net-N",
+        "leftnode": "Net",
+        "rightnode": "Node",
+        "lprops": [
+          {
+            "fontsize": "10"
+          },
+          {
+            "Name": "Net-N"
+          },
+          {
+            "label": "Net-N"
+          }
+        ]
+      },
+      {
+        "name": "Net-NetP",
+        "leftnode": "Net",
+        "rightnode": "NetProp",
+        "lprops": [
+          {
+            "Name": "Net-NetP"
+          },
+          {
+            "label": "NetP"
+          },
+          {
+            "fontsize": "10"
+          }
+        ]
+      }
+    ]
+  }
+}

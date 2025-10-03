@@ -1,0 +1,193 @@
+<!-- <h1 style="text-align: center;margin-top: 20px;">{{type}} Nettree Structure</h1> -->
+<!-- <div class="baseClass" style="margin-top: -15px;">
+        <div class="row1">
+                <div class="dropdown">
+                        <select class="customSelect" name="type" [(ngModel)]="type" (change)="changeType()">
+                                <option value="carboncycle">Carbon Cycle</option>
+                                <option value="socialnet">Socialnet</option>
+                                <option value="nettree">Net Tree</option>
+                                <option value="rete">rete</option>
+                                <option value="kennedyfamily">Kennedy Family</option>
+                        </select>
+                </div>
+        </div>
+
+        <div class="row2">
+                <div class="externalFile">
+                        <label style="padding-right: 28px;
+                        font-size: 22px;">Add External Json File :</label>
+                        <input type="file" id="upload" (change)="addJson($event)" hidden accept=".json, .txt, .unet" />
+                        <label for="upload" class="chooseFile">Choose file</label>
+                </div>
+        </div>
+</div> -->
+
+<div class="custom-container">
+        <div class="class1" [ngClass]="{'hide': showNettree == false}">
+                <div class="divClass">
+                        <div class="cross" (click)="closeNetree();"><i class="fa-solid fa-xmark"></i></div>
+                        <p class="text-center heading1" style="padding-top: 5px;">{{type}} NetTree™ </p>
+                </div>
+                <div class="mainClass">
+                        <div *ngIf="upperArr">
+                                <div class="upperDiv" *ngFor="let a of upperArr; let index = index;">
+                                        <div *ngIf="!a.hidden">
+                                                <span *ngFor="let ins of getArr(a.spaces,maxLoop)" class="aboveTree">
+                                                        <span *ngIf="checkLineConnect(a,index,upperArr,ins)">
+                                                                <div class="linenotationclass">│</div>
+                                                        </span>
+                                                        <span
+                                                                *ngIf="!checkLineConnect(a,index,upperArr,ins)">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                                </span>
+                                                <span [ngClass]="{ 'aboveTree': a.type == 'above' }">
+                                                        <span *ngIf="checksubnode(a,upperArr,index)">
+                                                                <div class="expandclass linenotationclass"
+                                                                        (click)="expandClick(index,'above')">
+                                                                        <span *ngIf="a.isExpand">-</span>
+                                                                        <span *ngIf="!a.isExpand">+</span>
+                                                                </div>
+                                                        </span>
+                                                        <span *ngIf="!checksubnode(a,upperArr,index)">
+                                                                <div class="linenotationclass">
+                                                                        {{getLinkLine(a,upperArr,a.type,index)}}</div>
+                                                        </span>
+                                                </span>
+
+                                                <span class="aboveTree" *ngIf="a.type == 'above'">
+                                                        < {{checkExtended(a) ? '^' :''}} <span
+                                                                (click)="openDialog(a,upperArr,index,'above')"
+                                                                class="crsr" [matMenuTriggerFor]="menu">≡
+                                                </span>
+                                                <mat-menu #menu="matMenu">
+                                                        <div (click)="doSomething($event);">
+                                                                <app-addlinks-dialog
+                                                                        *ngIf="showDialog"></app-addlinks-dialog>
+                                                        </div>
+                                                </mat-menu>
+                                                <span *ngIf="templateSelected == false">{{a.leftnode}} ->
+                                                        <span [innerHTML]="getLabel(a)"></span> ({{a.rightnode}})</span>
+                                                <span
+                                                        *ngIf="templateSelected == true">{{checkTemplate(a.leftnode,"->",a,a.rightnode)}}</span>
+                                                <span></span>
+                                                </span>
+                                                <span *ngIf="a.type == 'below'"> {{checkExtended(a) ? '^' :''}}
+                                                        <span (click)="openDialog(a,upperArr,index,'above')"
+                                                                class="crsr" [matMenuTriggerFor]="menu">≡ </span>
+                                                        <mat-menu #menu="matMenu">
+                                                                <div (click)="doSomething($event);">
+                                                                        <app-addlinks-dialog
+                                                                                *ngIf="showDialog"></app-addlinks-dialog>
+                                                                </div>
+                                                        </mat-menu>
+                                                        <span *ngIf="templateSelected == false">{{a.rightnode}} <- <span
+                                                                        [innerHTML]="getLabel(a)"></span>
+                                                        ({{a.leftnode}})</span>
+                                                <span *ngIf="templateSelected == true">{{checkTemplate(a.leftnode,"<-",a,a.rightnode)}}
+                                                                </span>
+                                                </span>
+                                        </div>
+                                </div>
+                        </div>
+
+                        <div class="centerDiv" *ngIf="startpoint.length"> > ≡ {{startpoint}}<br></div>
+
+                        <div *ngIf="lowerArr">
+                                <div class="lowerDiv" *ngFor="let a of lowerArr; let index = index;">
+                                        <div *ngIf="!a.hidden">
+                                                <span *ngFor="let ins of getArr(a.spaces,maxLoop)">
+                                                        <span *ngIf="checkLineConnect(a,index,lowerArr,ins)">
+                                                                <div class="linenotationclass">│</div>
+                                                        </span>
+                                                        <span
+                                                                *ngIf="!checkLineConnect(a,index,lowerArr,ins)">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                                                </span>
+                                                <span [ngClass]="{ 'aboveTree': a.type == 'above' }">
+                                                        <span *ngIf="checksubnode(a,lowerArr,index)">
+                                                                <div class="expandclass linenotationclass"
+                                                                        (click)="expandClick(index,'lower')">
+                                                                        <span *ngIf="a.isExpand">-</span>
+                                                                        <span *ngIf="!a.isExpand">+</span>
+                                                                </div>
+                                                        </span>
+                                                        <span *ngIf="!checksubnode(a,lowerArr,index)">
+                                                                <div class="linenotationclass">
+                                                                        {{getLinkLine(a,lowerArr,a.type,index)}}</div>
+                                                        </span>
+                                                </span>
+
+                                                <span class="aboveTree" *ngIf="a.type == 'above' ">
+                                                        < {{checkExtended(a) ? '^' :''}} <span
+                                                                (click)="openDialog(a,lowerArr,index,'lower')"
+                                                                class="crsr" [matMenuTriggerFor]="menu">≡
+                                                </span>
+                                                <mat-menu #menu="matMenu">
+                                                        <div (click)="doSomething($event);">
+                                                                <app-addlinks-dialog
+                                                                        *ngIf="showDialog"></app-addlinks-dialog>
+                                                        </div>
+                                                </mat-menu>
+                                                <span *ngIf="templateSelected == false">{{a.leftnode}} ->
+                                                        <span [innerHTML]="getLabel(a)"></span> ({{a.rightnode}})</span>
+                                                <span *ngIf="templateSelected == true">{{checkTemplate(a.leftnode,"->",a,a.rightnode)}}
+                                                </span>
+                                                </span>
+                                                <span *ngIf="a.type == 'below'"> {{checkExtended(a) ? '^' :''}}
+                                                        <span (click)="openDialog(a,lowerArr,index,'lower')"
+                                                                class="crsr" [matMenuTriggerFor]="menu">≡ </span>
+                                                        <mat-menu #menu="matMenu">
+                                                                <div (click)="doSomething($event);">
+                                                                        <app-addlinks-dialog
+                                                                                *ngIf="showDialog"></app-addlinks-dialog>
+                                                                </div>
+                                                        </mat-menu>
+                                                        <span *ngIf="templateSelected == false">{{a.rightnode}} <- <span
+                                                                        [innerHTML]="getLabel(a)"></span>
+                                                        ({{a.leftnode}})</span>
+                                                <span *ngIf="templateSelected == true">{{checkTemplate(a.leftnode,"<-",a,a.rightnode)}}
+                                                                </span>
+                                                </span>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+
+                <!-- unlinked nodes -->
+                <div style="margin-top: 10px;" *ngIf="unLinkedNodes.length">
+                        <div *ngFor="let node of unLinkedNodes; let index2 = index;"><span class=""
+                                        style="margin-top: 5px;">> ≡ {{node}}</span>
+                        </div>
+                </div>
+
+        </div>
+
+        <div class="class1" [ngClass]="{'hide': showMermaid == false}">
+                <div class="divClass1">
+                        <div class="cross" (click)="closeMermaid();"><i class="fa-solid fa-xmark"></i></div>
+                        <p class="text-center heading1" style="padding-top: 5px;"> Drawn Network </p>
+                </div>
+                <div style="margin-top: 25px; margin-bottom: 25px;text-align: center;">
+                        <div #mermaid></div>
+                </div>
+        </div>
+
+        <div class="class1" [ngClass]="{'hide': showUnet == false}">
+                <div class="divClass1">
+                        <div class="cross" (click)="closeJson();"><i class="fa-solid fa-xmark"></i></div>
+                        <p class="text-center heading1" style="padding-top: 5px;">{{type}} .unet </p>
+                </div>
+                <div style="margin-top: 25px; margin-bottom: 25px;">
+                        <app-unet-view></app-unet-view>
+                </div>
+        </div>
+
+        <div class="class1" [ngClass]="{'hide': showKnownNav == false}">
+                <div class="divClass1">
+                        <div class="cross" (click)="closeKnownNav();"><i class="fa-solid fa-xmark"></i></div>
+                        <p class="text-center heading1" style="padding-top: 5px;">KnownNav</p>
+                </div>
+                <div style="margin-top: 25px; margin-bottom: 25px;">
+                        <app-known-nav-view></app-known-nav-view>
+                </div>
+        </div>
+
+</div>

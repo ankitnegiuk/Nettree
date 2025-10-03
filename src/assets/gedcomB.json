@@ -1,0 +1,67 @@
+{
+    "network": {
+        "name": "gedcomIface",
+        "networkFlow": "Fam:KENNEDY-SKAKEL",
+        "netprops": [
+            {
+                "interface": "gedcomIface"
+            },
+            {
+                "filename": "gedcomiface.unet"
+            },
+            {
+                "NetworkKnownAs": "Family Tree"
+            },
+            {
+                "NodeKnownAs": "IND|FAM"
+            },
+            {
+                "LinkKnownAs": "Relationship"
+            },
+            {
+                "LineSpecNodeNameTrigger": "IND|FAM"
+            },
+            {
+                "version": "20200323 1454"
+            }
+        ],
+        "nodes": [
+            {
+                "name": "FAM",
+                "nprops": [
+                    {
+                        "hypo": "RightNode.Name+' <- '+LinkProp.label+' ('+LeftNode.Name+') Death: '+LeftNode.Death+RightNode.Death+' Birth:'+LeftNode.Birth"
+                    },
+                    {
+                        "hyper": "LeftNode.Name+' -> '+LinkProp.label+' ('+RightNode.Name+') Father: '+RightNode.Father+LeftNode.Father+' Mother:'+RightNode.Mother"
+                    }
+                ]
+            },
+            {
+                "name": "IND",
+                "nprops": [
+                    {
+                        "hypo": "RightNode.Name+' <- '+LinkProp.label+' ('+LeftNode.Name+') xRef: '+LeftNode.xRef+RightNode.xRef+' LineControl:'+LeftNode.LineControl"
+                    },
+                    {
+                        "hyper": "LeftNode.Name+' -> '+LinkProp.label+' ('+RightNode.Name+') Married: '+RightNode.Marriage+LeftNode.Marriage+' Gender:'+RightNode.Sex"
+                    },
+                    {
+                        "focus": "Node.Name"
+                    },
+                    {
+                        "label": "fmfmfmfmfmfm"
+                    }
+                ]
+            }
+        ],
+        "links": [
+            {
+                "leftnode": "FAM",
+                "rightnode": "IND",
+                "name": "FAM-IND",
+                "lprops": []
+            }
+        ]
+    }
+}

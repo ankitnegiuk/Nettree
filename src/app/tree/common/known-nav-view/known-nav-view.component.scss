@@ -1,0 +1,200 @@
+.outerBox {
+    display    : flex;
+    padding-top: 30px;
+}
+
+.addFirstLayerBtn {
+    margin       : 10px 0px 10px 0px;
+    padding      : 6px;
+    cursor       : pointer;
+    border       : 1px solid #7c7c7c;
+    border-radius: 0.3rem;
+}
+
+.inputBox {
+    padding: 5px;
+    width  : 90%;
+    border : none;
+}
+
+.dot {
+    margin-right: 9px;
+    font-size   : 0.4rem;
+    color       : #4c4343;
+}
+
+.fa-trash {
+    margin-left: 10px;
+    color      : rgb(199 25 25);
+    font-size  : 18px;
+    cursor     : pointer;
+}
+
+.yellowBG {
+    background-color: #f8f996;
+}
+
+.pinkBG {
+    background-color: #ffe4e1;
+}
+
+.greenBG {
+    background-color: #b9ffc8;
+}
+
+.blueBG {
+    background-color: #e0ffff;
+}
+
+.multipleDots {
+    display: none;
+}
+
+.dot-container:hover .multipleDots {
+    display       : inline;
+    vertical-align: middle;
+    margin-right  : 10px;
+}
+
+
+.customSelect {
+    width        : 170px;
+    height       : 26px;
+    border-radius: 5px;
+    padding      : 1px;
+    cursor       : pointer;
+}
+
+.divClass {
+    background-color: #b9c8ff;
+    border-bottom   : 5px double;
+    height          : 40px;
+    text-align      : center;
+}
+
+.divClass1 {
+    background-color: #b9ffc8;
+    border-bottom   : 5px double;
+    height          : 40px;
+    text-align      : center;
+}
+
+.heading1 {
+    font-size  : 22px;
+    font-weight: 700;
+    font-family: auto;
+    margin     : 0px;
+}
+
+.wrapper .sidebar {
+    background: rgb(5, 68, 104);
+    position  : fixed;
+    left      : 0;
+    width     : 225px;
+    height    : 100%;
+    padding   : 20px 0;
+    transition: all 0.5s ease;
+}
+
+table {
+    border: none;
+}
+
+.rotateUp {
+    transition        : 0.30s;
+    -webkit-transition: 0.30s;
+    -moz-transition   : 0.30s;
+    -ms-transition    : 0.30s;
+    -o-transition     : 0.30s;
+    -webkit-transform : rotate(180deg);
+    -moz-transform    : rotate(180deg);
+    -o-transform      : rotate(180deg);
+    -ms-transform     : rotate(180deg);
+    transform         : rotate(180deg);
+}
+
+.rotateDown {
+    transition        : 0.30s;
+    -webkit-transition: 0.30s;
+    -moz-transition   : 0.30s;
+    -ms-transition    : 0.30s;
+    -o-transition     : 0.30s;
+    -webkit-transform : rotate(0deg);
+    -moz-transform    : rotate(0deg);
+    -o-transform      : rotate(0deg);
+    -ms-transform     : rotate(0deg);
+    transform         : rotate(0deg);
+}
+
+.downArrow {
+    float       : right;
+    margin-right: 26px;
+    margin-top  : 2px;
+}
+
+// .mat-accordion .mat-expansion-panel {
+//     background: rgb(248, 249, 250) !important;
+// }
+
+.class1 {
+    border : 5px double;
+    padding: 0px;
+}
+
+.custom-container {
+    padding-top             : 30px;
+    display                 : grid;
+    grid-template-columns   : repeat(2, 1fr); //Two columns per row
+    // gap                  : 10px; //Adjust the gap between divs as needed
+}
+
+.mbox {
+    display: flex;
+}
+
+.menuBox {
+    width: 25px;
+}
+
+.mainClass {
+    padding    : 10px;
+    overflow-x : auto;
+    overflow-y : hidden;
+    white-space: nowrap;
+}
+
+.crsr {
+    cursor: pointer;
+}
+
+.upperDiv {
+    padding-left: 15px;
+}
+
+.aboveTree {
+    color: blue;
+}
+
+.lowerDiv {
+    padding-left: 15px;
+}
+
+.expandclass {
+    background: #f5f2a9;
+    text-align: center;
+    display   : table-cell;
+    cursor    : pointer;
+}
+
+.linenotationclass {
+    width  : 16px;
+    height : 18.5px;
+    display: table-cell;
+}
+
+/* Media query for responsiveness */
+@media (max-width: 822px) {
+    .custom-container {
+        grid-template-columns: repeat(1, 1fr); //One column per row on smaller screens
+    }
+}

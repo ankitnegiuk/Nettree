@@ -1,0 +1,45 @@
+{
+    "network": {
+        "name": "linespecList",
+        "netprops": [
+            {
+                "filename": "linespec.List.unet"
+            },
+            {
+                "NetworkKnownAs": "List"
+            },
+            {
+                "NodeKnownAs": "Item"
+            },
+            {
+                "LinkKnownAs": "Link"
+            },
+            {
+                "LineSpecNodeNameTrigger": "na"
+            },
+            {
+                "version": "20231101 1454"
+            }
+        ], 
+        "nodes": [
+            {
+                "name": "Item",
+                "nprops": [
+                    {
+                        "hypo": "LeftNode.Name+': '+LeftNode.etc"
+                    },
+                    {
+                        "hyper: "LeftNode.Name+': '+LeftNode.etc"
+                    }
+                    {
+                        "focus": "Node.Name"
+                    },
+                    {
+                        "label": ""
+                    }
+                ]
+            }
+        ],
+        "links": []
+    }
+}

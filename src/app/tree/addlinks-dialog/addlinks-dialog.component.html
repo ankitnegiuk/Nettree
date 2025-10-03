@@ -1,0 +1,96 @@
+<div class="modalClass" *ngIf="showModal">
+    <!-- <div class="cross" (click)="close();"><i class="fa-solid fa-xmark"></i></div> -->
+    <div class="subClass1">
+        <!-- Parent Line: -->
+        <p class="table-text-class lineClass" *ngIf="data.obj.type == 'above'">Line: < ≡ {{data.obj.leftnode}} ->
+                <span *ngFor="let item of data.obj.lprops">{{item.label}}</span> (<span
+                    class="spanClass">{{data?.obj?.rightnode}}</span>)
+        </p>
+        <p class="table-text-class lineClass" *ngIf="data.obj.type == 'below'">Line: ≡ {{data.obj.rightnode}} <- <span
+                *ngFor="let item of data.obj.lprops">{{item.label}}</span> (<span
+                    class="spanClass">{{data?.obj?.leftnode}}</span>)
+        </p>
+
+        <!-- Line: -->
+        <!-- <p class="table-text-class lineClass" *ngIf="data.obj.type == 'above'">Line: {{data.obj.leftnode}}->(<span
+                class="spanClass">{{data?.obj?.rightnode}}</span>) <i
+                class="fa-solid fa-arrow-left-long purpleClass"></i> </p>
+        <p class="table-text-class lineClass" *ngIf="data.obj.type == 'below'">Line: {{data.obj.rightnode}}<-(<span
+                class="spanClass">{{data?.obj?.leftnode}}</span>) <i
+                    class="fa-solid fa-arrow-left-long purpleClass"></i> </p> -->
+
+        <!-- Title: -->
+        <p class="table-text-class secondRowClass"><span class="bold">Title: {{data?.network?.name}}</span>
+            <!-- <span class="spanClass1 spanClass">≡</span> -->
+        </p>
+
+        <!-- expand and collapse -->
+        <p *ngIf="showExpandCollapse" class="table-text-class purpleClass lineClass">
+            <span (click)="expand()" class="point">{{data?.obj?.isExpand == true ? "- Collapse" : "+ expand" }}</span>
+        </p>
+
+        <!-- Change Focus to -->
+        <p class="table-text-class purpleClass lineClass point" (click)="changeFocus();">Change Focus to
+            {{data?.obj?.type == "above" ? data.obj?.leftnode :
+            data.obj?.rightnode}}
+        </p>
+
+        <!-- ***************** Relation: add, edit & delete start **************** -->
+        <p class="table-text-class blue"><span class="bold">Relation:</span> <span class="purpleClass bold"
+                style="margin-left:5px">{{data?.obj?.name}}</span> <span class="spanClass1 spanClass point"
+                [matMenuTriggerFor]="menu">≡</span> </p>
+
+        <mat-menu #menu="matMenu">
+            <button mat-menu-item (click)="add();">Add Link</button>
+            <button mat-menu-item (click)="edit();">Edit Link</button>
+            <button mat-menu-item (click)="delete();">Delete Link</button>
+            <button mat-menu-item (click)="addLprop();">Add lprop</button>
+        </mat-menu>
+        <!-- ***************** Relation: add, edit & delete end **************** -->
+
+        <!-- L: and R: -->
+        <p class="table-text-class lightGreen">L: {{data?.obj?.leftnode}}</p>
+        <p class="table-text-class lightGreen">R: {{data?.obj?.rightnode}}</p>
+
+        <!-- nprops -->
+        <div class="table-text-class lineClass1 columnDiv" *ngFor="let item of data?.obj?.lprops">
+            <p class="columnClass" [innerHTML]="getItemKeyValue(item)[0].key"></p>
+            <p class="columnClass1" [ngClass]="{'point':getItemKeyValue(item)[0].key == 'hyperlink'}"
+                [innerHTML]="getItemKeyValue(item)[0].value"
+                (click)="checkHyperLinkAndRedirect(getItemKeyValue(item)[0].key,getItemKeyValue(item)[0].value)"></p>
+        </div>
+
+        <p class="table-text-class lightGreen"><span class="bold">L:</span><span class="purpleClass bold"
+                style="margin-left:5px">{{data?.obj?.leftnode}}</span> <span class="spanClass1 spanClass point"
+                [matMenuTriggerFor]="leftnPropsMenu">≡</span></p>
+
+        <div class="table-text-class lineClass1 columnDiv" *ngFor="let item of leftNodesData">
+            <p class="columnClass" [innerHTML]="getItemKeyValue(item)[0].key"></p>
+            <p class="columnClass1" [ngClass]="{'point':getItemKeyValue(item)[0].key == 'hyperlink'}"
+                [innerHTML]="getItemKeyValue(item)[0].value"
+                (click)="checkHyperLinkAndRedirect(getItemKeyValue(item)[0].key,getItemKeyValue(item)[0].value)"></p>
+        </div>
+
+        <mat-menu #leftnPropsMenu="matMenu">
+            <button mat-menu-item (click)="addNProp(data?.obj?.leftnode);">Add nProp</button>
+            <button mat-menu-item (click)="editNProp(data?.obj?.leftnode);">Update nProp</button>
+        </mat-menu>
+
+        <p class="table-text-class lightGreen"><span class="bold">R:</span><span class="purpleClass bold"
+                style="margin-left:5px">{{data?.obj?.rightnode}}</span><span class="spanClass1 spanClass point"
+                [matMenuTriggerFor]="rightnPropsMenu">≡</span></p>
+
+        <div class="table-text-class lineClass1 columnDiv" *ngFor="let item of rightNodesData">
+            <p class="columnClass" [innerHTML]="getItemKeyValue(item)[0].key"></p>
+            <p class="columnClass1" [ngClass]="{'point':getItemKeyValue(item)[0].key == 'hyperlink'}"
+                [innerHTML]="getItemKeyValue(item)[0].value"
+                (click)="checkHyperLinkAndRedirect(getItemKeyValue(item)[0].key,getItemKeyValue(item)[0].value)"></p>
+        </div>
+
+        <mat-menu #rightnPropsMenu="matMenu">
+            <button mat-menu-item (click)="addNProp(data?.obj?.rightnode);">Add nProp</button>
+            <button mat-menu-item (click)="editNProp(data?.obj?.rightnode);">Update nProp</button>
+        </mat-menu>
+
+    </div>
+</div>

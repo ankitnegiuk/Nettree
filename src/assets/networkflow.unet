@@ -1,0 +1,1074 @@
+{
+    "network": {
+        "name": "AreaBioinformatics",
+        "nodes": [
+            {
+                "name": "Template spec",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "NetTree",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Net"
+                    },
+                    {
+                        "NodeKnownAs": "Node"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "name": "Net",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "File Explorer",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "File System"
+                    },
+                    {
+                        "NodeKnownAs": "File|Folder"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "name": "File System",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Genealogy",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Family Tree"
+                    },
+                    {
+                        "NodeKnownAs": "IND|FAM"
+                    },
+                    {
+                        "LinkKnownAs": "Relation"
+                    }
+                ]
+            },
+            {
+                "name": "Family Tree",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Graph Theory",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Graph"
+                    },
+                    {
+                        "NodeKnownAs": "Vertex"
+                    },
+                    {
+                        "LinkKnownAs": "Edge"
+                    }
+                ]
+            },
+            {
+                "name": "Graph",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Brainstorming",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Topic"
+                    },
+                    {
+                        "NodeKnownAs": "Point"
+                    },
+                    {
+                        "LinkKnownAs": "Line"
+                    }
+                ]
+            },
+            {
+                "name": "Topic",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Ontology",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Ontology"
+                    },
+                    {
+                        "NodeKnownAs": "Class"
+                    },
+                    {
+                        "LinkKnownAs": "Slot"
+                    }
+                ]
+            },
+            {
+                "name": "Ontology",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "IT (analysis)",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Flow"
+                    },
+                    {
+                        "NodeKnownAs": "Process"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "name": "Flow",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Network Mgmt.",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Network"
+                    },
+                    {
+                        "NodeKnownAs": "Node"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "name": "Network",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Genomics",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Assembly"
+                    },
+                    {
+                        "NodeKnownAs": "Genome"
+                    },
+                    {
+                        "LinkKnownAs": "Pair"
+                    }
+                ]
+            },
+            {
+                "name": "Assembly",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Genetics",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Pedigree Chart"
+                    },
+                    {
+                        "NodeKnownAs": "Individual"
+                    },
+                    {
+                        "LinkKnownAs": "Relation"
+                    }
+                ]
+            },
+            {
+                "name": "Pedigree Chart",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Project Mgmt.",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Task Chart"
+                    },
+                    {
+                        "NodeKnownAs": "Milestone"
+                    },
+                    {
+                        "LinkKnownAs": "Task"
+                    }
+                ]
+            },
+            {
+                "name": "Task Chart",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Chemistry",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Bonding"
+                    },
+                    {
+                        "NodeKnownAs": "Atom"
+                    },
+                    {
+                        "LinkKnownAs": "Bond"
+                    }
+                ]
+            },
+            {
+                "name": "Bonding",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Social Network",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "SocialNet"
+                    },
+                    {
+                        "NodeKnownAs": "Person"
+                    },
+                    {
+                        "LinkKnownAs": "Connection"
+                    }
+                ]
+            },
+            {
+                "name": "SocialNet",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Process Map",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Map"
+                    },
+                    {
+                        "NodeKnownAs": "Element"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "name": "Map",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "AI",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Rete"
+                    },
+                    {
+                        "NodeKnownAs": "Fact|Data"
+                    },
+                    {
+                        "LinkKnownAs": "Relation"
+                    }
+                ]
+            },
+            {
+                "name": "Rete",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Management",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Org Chart"
+                    },
+                    {
+                        "NodeKnownAs": "Position"
+                    },
+                    {
+                        "LinkKnownAs": "Report"
+                    }
+                ]
+            },
+            {
+                "name": "Org Chart",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Taxonomy",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Taxonomy Chart"
+                    },
+                    {
+                        "NodeKnownAs": "Organism"
+                    },
+                    {
+                        "LinkKnownAs": "MemberOf"
+                    }
+                ]
+            },
+            {
+                "name": "Taxonomy Chart",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "CASE",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "UseCase"
+                    },
+                    {
+                        "NodeKnownAs": "Actor"
+                    },
+                    {
+                        "LinkKnownAs": "Action"
+                    }
+                ]
+            },
+            {
+                "name": "UseCase",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "ER Diagramming",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "ERDiagram"
+                    },
+                    {
+                        "NodeKnownAs": "Table"
+                    },
+                    {
+                        "LinkKnownAs": "Relationship"
+                    }
+                ]
+            },
+            {
+                "name": "ERDiagram",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Meal Prep",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Recipe"
+                    },
+                    {
+                        "NodeKnownAs": "Ingredient"
+                    },
+                    {
+                        "LinkKnownAs": "IncludedIn"
+                    }
+                ]
+            },
+            {
+                "name": "Recipe",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Bioinformatics",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "DiseaseNet"
+                    },
+                    {
+                        "NodeKnownAs": "Gene|Phenotype"
+                    },
+                    {
+                        "LinkKnownAs": "Association"
+                    }
+                ]
+            },
+            {
+                "name": "DiseaseNet",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Strategic Plan",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Plan"
+                    },
+                    {
+                        "NodeKnownAs": "Goal | Objective | ToDo"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "name": "Plan",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Concept Maps",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Map"
+                    },
+                    {
+                        "NodeKnownAs": "Concept"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "name": "Map",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Knowledge Maps",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Map"
+                    },
+                    {
+                        "NodeKnownAs": "Asset"
+                    },
+                    {
+                        "LinkKnownAs": "Connection"
+                    }
+                ]
+            },
+            {
+                "name": "Mind Map",
+                "nprops": [
+                    {
+                        "nflow": true
+                    },
+                    {
+                        "NetworkKnownAs": "Theme"
+                    },
+                    {
+                        "NodeKnownAs": "Key Words"
+                    },
+                    {
+                        "LinkKnownAs": "Associations"
+                    }
+                ]
+            },
+            {
+                "name": "Theme",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            }
+        ],
+        "links": [
+            {
+                "leftnode": "Template spec",
+                "rightnode": "Template spec",
+                "name": "Template spec-Template spec",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "NetTree",
+                "rightnode": "Net",
+                "name": "NetTree-Net",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Node"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "leftnode": "File Explorer",
+                "rightnode": "File System",
+                "name": "File Explorer-File System",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "File|Folder"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genealogy",
+                "rightnode": "Family Tree",
+                "name": "Genealogy-Family Tree",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "IND|FAM"
+                    },
+                    {
+                        "LinkKnownAs": "Relation"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Family Tree",
+                "rightnode": "gedcomA",
+                "name": "Family Tree-gedcomA",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Family Tree",
+                "rightnode": "gedcomB",
+                "name": "Family Tree-gedcomB",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genealogy",
+                "rightnode": "new flow template file",
+                "name": "Genealogy-new flow template file",
+                "lprops": [
+                    {
+                        "tempSpec": true
+                    }
+                ]
+            },
+            {
+                "leftnode": "Graph Theory",
+                "rightnode": "Graph",
+                "name": "Graph Theory-Graph",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Vertex"
+                    },
+                    {
+                        "LinkKnownAs": "Edge"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Brainstorming",
+                "rightnode": "Topic",
+                "name": "Brainstorming-Topic",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Point"
+                    },
+                    {
+                        "LinkKnownAs": "Line"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Ontology",
+                "rightnode": "Ontology",
+                "name": "Ontology-Ontology",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Class"
+                    },
+                    {
+                        "LinkKnownAs": "Slot"
+                    }
+                ]
+            },
+            {
+                "leftnode": "IT (analysis)",
+                "rightnode": "Flow",
+                "name": "IT (analysis)-Flow",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Process"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Network Mgmt.",
+                "rightnode": "Network",
+                "name": "Network Mgmt.-Network",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Node"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genomics",
+                "rightnode": "Assembly",
+                "name": "Genomics-Assembly",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Genome"
+                    },
+                    {
+                        "LinkKnownAs": "Pair"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genetics",
+                "rightnode": "Pedigree Chart",
+                "name": "Genetics-Pedigree Chart",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Individual"
+                    },
+                    {
+                        "LinkKnownAs": "Relation"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Project Mgmt.",
+                "rightnode": "Task Chart",
+                "name": "Project Mgmt.-Task Chart",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Milestone"
+                    },
+                    {
+                        "LinkKnownAs": "Task"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Chemistry",
+                "rightnode": "Bonding",
+                "name": "Chemistry-Bonding",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Atom"
+                    },
+                    {
+                        "LinkKnownAs": "Bond"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Social Network",
+                "rightnode": "SocialNet",
+                "name": "Social Network-SocialNet",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Person"
+                    },
+                    {
+                        "LinkKnownAs": "Connection"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Process Map",
+                "rightnode": "Map",
+                "name": "Process Map-Map",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Element"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "leftnode": "AI",
+                "rightnode": "Rete",
+                "name": "AI-Rete",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Fact|Data"
+                    },
+                    {
+                        "LinkKnownAs": "Relation"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Management",
+                "rightnode": "Org Chart",
+                "name": "Management-Org Chart",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Position"
+                    },
+                    {
+                        "LinkKnownAs": "Report"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Taxonomy",
+                "rightnode": "Taxonomy Chart",
+                "name": "Taxonomy-Taxonomy Chart",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Organism"
+                    },
+                    {
+                        "LinkKnownAs": "MemberOf"
+                    }
+                ]
+            },
+            {
+                "leftnode": "CASE ",
+                "rightnode": "UseCase",
+                "name": "CASE -UseCase",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Actor"
+                    },
+                    {
+                        "LinkKnownAs": "Action"
+                    }
+                ]
+            },
+            {
+                "leftnode": "ER Diagramming",
+                "rightnode": "ERDiagram",
+                "name": "ER Diagramming-ERDiagram",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Table"
+                    },
+                    {
+                        "LinkKnownAs": "Relationship"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Meal Prep",
+                "rightnode": "Recipe",
+                "name": "Meal Prep-Recipe",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Ingredient"
+                    },
+                    {
+                        "LinkKnownAs": "IncludedIn"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Bioinformatics",
+                "rightnode": "DiseaseNet",
+                "name": "Bioinformatics-DiseaseNet",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Gene|Phenotype"
+                    },
+                    {
+                        "LinkKnownAs": "Association"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Strategic Plan",
+                "rightnode": "Plan",
+                "name": "Strategic Plan-Plan",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Goal | Objective | ToDo"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Concept Maps",
+                "rightnode": "Map",
+                "name": "Concept Maps-Map",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Concept"
+                    },
+                    {
+                        "LinkKnownAs": "Link"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Knowledge Maps",
+                "rightnode": "Map",
+                "name": "Knowledge Maps-Map",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Asset"
+                    },
+                    {
+                        "LinkKnownAs": "Connection"
+                    }
+                ]
+            },
+            {
+                "leftnode": "Mind Map",
+                "rightnode": "Theme",
+                "name": "Mind Map-Theme",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    },
+                    {
+                        "NodeKnownAs": "Key Words"
+                    },
+                    {
+                        "LinkKnownAs": "Associations"
+                    }
+                ]
+            }
+        ]
+    }
+}

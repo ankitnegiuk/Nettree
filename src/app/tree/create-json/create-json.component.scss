@@ -1,0 +1,325 @@
+.baseClass {
+    // padding      : 20px;
+    // padding      : 6px;
+    // padding-left : 35px;
+    // padding-right: 35px;
+    padding-top   : 30px;
+    // display    : -webkit-box;
+    display       : flex;
+}
+
+.class1 {
+    border : 5px double;
+    padding: 0px;
+    width  : 50%;
+}
+
+.class2 {
+    border : 5px double;
+    padding: 0px;
+    width  : 50%;
+}
+
+.divClass {
+    background-color: #b9c8ff;
+    border-bottom   : 5px double;
+    height          : 40px;
+    text-align      : center;
+}
+
+.divClass1 {
+    background-color: #b9ffc8;
+    border-bottom   : 5px double;
+    height          : 40px;
+    text-align      : center;
+}
+
+.heading1 {
+    font-size  : 22px;
+    font-weight: 700;
+    font-family: auto;
+    margin     : 0px;
+}
+
+
+.fa-trash {
+    margin-left: 10px;
+    color      : rgb(199 25 25);
+    font-size  : 18px;
+    cursor     : pointer;
+}
+
+.yellowBG {
+    background-color: #f8f996;
+}
+
+.pinkBG {
+    background-color: #ffe4e1;
+}
+
+.greenBG {
+    background-color: #b9ffc8;
+}
+
+.blueBG {
+    background-color: #e0ffff;
+}
+
+.glass {
+    color: #2d338a;
+}
+
+.addBtn {
+    padding      : 4px;
+    cursor       : pointer;
+    border       : 1px solid #7c7c7c;
+    border-radius: 0.3rem;
+}
+
+.addBtn:hover {
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.customSelect {
+    width        : 170px;
+    height       : 26px;
+    border-radius: 5px;
+    padding      : 1px;
+    cursor       : pointer;
+}
+
+.customForm3 {
+    width           : 230px;
+    height          : 28px;
+    border-radius   : 5px;
+    background-color: #f8f996;
+}
+
+.blueBG {
+    background-color: #e0ffff;
+}
+
+.col4 {
+    width  : 100% !important;
+    padding: 0px !important;
+}
+
+.json-container {
+    white-space           : pre-wrap;
+    padding               : 10px;
+    // border             : 1px solid #ccc;
+    // background-color: #f5f5f5;
+    font-family           : monospace;
+}
+
+/* width */
+::-webkit-scrollbar {
+    width : 10px !important;
+    height: 10px !important;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background   : rgba(99, 99, 99, 0.2);
+    border-radius: 10px;
+}
+
+.mr10 {
+    margin-right: 10px;
+}
+
+.ml20 {
+    margin-left: 20px;
+}
+
+
+.customForm,
+.customForm2,
+.customForm3 {
+    height: 19px;
+}
+
+.customBtn {
+    padding: 4px;
+}
+
+.downloadBTn {
+    display     : flow-root;
+    margin-right: 19px;
+}
+
+/* On screens that are 992px or less, set the background color to blue */
+@media screen and (max-width: 601px) {
+    .addNetProps {
+        margin-top: 10px !important;
+    }
+
+    .addNetPropsDiv {
+        justify-content: center;
+        display        : flex;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .class1 {
+        width: 100%;
+    }
+
+    .class2 {
+        width      : 100%;
+        margin-top : 20px;
+        border-left: 5px double !important;
+    }
+
+    .baseClass {
+        display: block;
+    }
+}
+
+@media only screen and (max-width: 374px) and (min-width: 200px) {
+    .customForm2 {
+        width: 59px;
+    }
+
+    .customForm {
+        width: 200px;
+    }
+}
+
+@media only screen and (max-width: 525px) and (min-width: 375px) {
+    .customForm2 {
+        width: 96px;
+    }
+}
+
+@media only screen and (max-width: 650px) and (min-width: 526px) {
+    .customForm2 {
+        width: 172px;
+    }
+}
+
+@media only screen and (max-width: 768px) and (min-width: 651px) {
+    .customForm2 {
+        width: 234px;
+    }
+}
+
+
+@media only screen and (max-width: 1133px) and (min-width: 769px) {
+    .customForm2 {
+        width: 118px;
+    }
+
+    .addNetProps {
+        margin-top: 10px !important;
+    }
+
+    .addNetPropsDiv {
+        justify-content: center;
+        display        : flex;
+    }
+
+}
+
+@media only screen and (max-width: 1400px) and (min-width: 1134px) {
+    .customForm2 {
+        width: 210px;
+    }
+}
+
+// media query for links
+@media only screen and (max-width:546px) and (min-width:335px) {
+    .c1 {
+        display      : block;
+        margin-bottom: 10px;
+    }
+
+    .c2 {
+        display: block;
+    }
+
+    .mb10 {
+        display      : flex;
+        margin-bottom: 10px;
+
+    }
+
+    .left {
+        margin-right: 25px;
+    }
+
+    .right {
+        margin-right: 17px;
+    }
+
+    .name {
+        margin-right: 15px;
+    }
+}
+
+@media only screen and (max-width: 768px) and (min-width: 547px) {
+    .c1 {
+        display      : block;
+        margin-bottom: 10px;
+    }
+
+    .c2 {
+        display: block;
+    }
+}
+
+
+@media only screen and (max-width: 1010px) and (min-width: 769px) {
+    .c1 {
+        display      : block;
+        margin-bottom: 10px;
+    }
+
+    .c2 {
+        display: block;
+    }
+
+    .mb10 {
+        display      : flex;
+        margin-bottom: 10px;
+
+    }
+
+    .left {
+        margin-right: 25px;
+    }
+
+    .right {
+        margin-right: 17px;
+    }
+
+    .name {
+        margin-right: 15px;
+    }
+
+}
+
+@media only screen and (max-width: 1735px) and (min-width: 1011px) {
+    .c1 {
+        display      : block;
+        margin-bottom: 10px;
+    }
+
+    .c2 {
+        display: block;
+    }
+}
+
+@media only screen and (max-width: 1906px) and (min-width: 1736px) {
+    .customSelect {
+        width: 142px;
+    }
+
+    .customForm3 {
+        width: 203px;
+    }
+
+    .ml20 {
+        margin-left: 0px;
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "network": {
+        "name": "AreaBioinformatics",
+        "netprops": [
+            {
+                "comment": "Specifies Bioinformatics use of NetTree."
+            },
+            {
+                "Area": "Bioinformatics"
+            },
+            {
+                "NetworkKnownAs": "DiseaseNet"
+            },
+            {
+                "NodeKnownAs": "Gene|phenotype"
+            },
+            {
+                "LinkKnownAs": "Association"
+            },
+            {
+                "version": "202310281041"
+            },
+            {
+                "linespec": "LineDefault.unet"
+            },
+            {
+                "filename": "AreaBioinformatics.unet"
+            }
+        ],
+        "nodes": [
+            {
+                "name": "requiredNetprops",
+                "nprops": [
+                    {
+                        "NetworkKnownAs": "Bioinformatics"
+                    },
+                    {
+                        "NodeKnownAs": "Gene|phenotype"
+                    },
+                    {
+                        "LinkKnownAs": "Association"
+                    },
+                    {
+                        "version": ""
+                    }
+                ]
+            },
+            {
+                "name": "optionalNetprops",
+                "nprops": [
+                    {
+                        "NetPropsKnownAs": "DiseaseProps"
+                    },
+                    {
+                        "NodePropsKnownAs": "GeneProps|phenotypeProps"
+                    },
+                    {
+                        "LinkPropsKnownAs": "AssociationProps"
+                    }
+                ]
+            },
+            {
+                "name": "requiredNprops",
+                "nprops": []
+            },
+            {
+                "name": "optionalNprops",
+                "nprops": [
+                    {
+                        "Proteins": ""
+                    },
+                    {
+                        "Metabolites": ""
+                    }
+                ]
+            },
+            {
+                "name": "requiredLprops",
+                "nprops": []
+            },
+            {
+                "name": "optionalLprops",
+                "nprops": [
+                    {
+                        "Metabolism": ""
+                    },
+                    {
+                        "Gene Requlation": ""
+                    },
+                    {
+                        "Cell Signaling": ""
+                    },
+                    {
+                        "PPI": ""
+                    }
+                ]
+            }
+        ]
+    }
+}

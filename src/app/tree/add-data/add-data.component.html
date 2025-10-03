@@ -1,0 +1,55 @@
+<div class="modalClass">
+    <div class="cross" (click)="close();"><i class="fa-solid fa-xmark"></i></div>
+    <div class="subClass1">
+        <div class="table-text-class blue">
+            <div class="col4" *ngIf="!showLpropOnly && !showNpropOnly">
+                <div class="dropdown">
+                    <select class="customSelect greenBG" name="left" [(ngModel)]="left" (change)="changeNode()">
+                        <option selected value="">Select Left</option>
+                        <option *ngFor="let item of nodes" value="{{item.name}}">{{item.name}}</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col4" *ngIf="!showLpropOnly && !showNpropOnly">
+                <div class="dropdown">
+                    <select class="customSelect greenBG" name="right" [(ngModel)]="right" (change)="changeNode()">
+                        <option selected value="">Select Right</option>
+                        <option *ngFor="let item2 of nodes" value="{{item2.name}}">{{item2.name}}</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col4" *ngIf="!showLpropOnly && !showNpropOnly">
+                <label style="margin-right: 5px;">Name :</label>
+                <input type="text" class="customForm" [readonly]="editLinkName == false" [(ngModel)]="name">
+            </div>
+
+            <div class="col4" *ngIf="!showLpropOnly && !showNpropOnly">
+                <button class="customBtn" (click)="addInputField()">Add Link Prop</button>
+            </div>
+
+            <div style="margin: 10px 0px 10px 10px;" *ngFor="let inputField of inputFields">
+                <input [readOnly]="inputField.required" #firstInputField type="text" style="margin-right: 10px;"
+                    class="customForm2" [(ngModel)]="inputField.key" (keyup.enter)="submitNProp()" />
+                <input type="text" class="customForm2" [(ngModel)]="inputField.value" (keyup.enter)="submitNProp()" />
+                <!-- this delete icon is for links or lprops-->
+                <i *ngIf="!inputField.required && this.action == 'edit' || this.action == 'addlProp' || this.action == 'add'"
+                    class="fa-solid fa-trash" (click)="removeInputField(inputField.id)"></i>
+
+                <!-- this delete icon is for nodes or nprops -->
+                <i *ngIf="showNpropOnly && !inputField.required && this.action == 'editNProp'" class="fa-solid fa-trash"
+                    (click)="removeInputField(inputField.id)"></i>
+
+            </div>
+            <div>
+                <button *ngIf="!showLpropOnly && !showNpropOnly" style="margin-left: 10px;margin-bottom: 10px;"
+                    class="customBtn" (click)="submit()">Submit</button>
+
+                <button *ngIf="showLpropOnly" style="margin-left: 10px;margin-bottom: 10px;" class="customBtn"
+                    (click)="submitLprops()">Submit lProp</button>
+
+                <button *ngIf="showNpropOnly" style="margin-left: 10px;margin-bottom: 10px;" class="customBtn"
+                    (click)="submitNProp()">Submit nProp</button>
+            </div>
+        </div>
+    </div>
+</div>

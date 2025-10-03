@@ -1,0 +1,66 @@
+{
+    "network": {
+        "netprops": [
+            {
+                "lineSpec": "Template spec"
+            }
+        ],
+        "name": "new template file flow",
+        "nodes": [
+            {
+                "name": "requiredNetprops",
+                "nprops": [
+                    {
+                        "NetworkKnownAs": "Template"
+                    },
+                    {
+                        "NodeKnownAs": "Category"
+                    }
+                ]
+            },
+            {
+                "name": "optionalNetprops",
+                "nprops": [
+                    {
+                        "version": ""
+                    }
+                ]
+            },
+            {
+                "name": "requiredNprops",
+                "nprops": [
+                    {
+                        "Age": "25"
+                    },
+                    {
+                        "Birth": "02/11/1998"
+                    }
+                ]
+            },
+            {
+                "name": "optionalNprops",
+                "nprops": [
+                    {
+                        "Death": ""
+                    }
+                ]
+            },
+            {
+                "name": "requiredLprops",
+                "nprops": [
+                    {
+                        "label": ""
+                    }
+                ]
+            },
+            {
+                "name": "optionalLprops",
+                "nprops": [
+                    {
+                        "rexg": ""
+                    }
+                ]
+            }
+        ]
+    }
+}

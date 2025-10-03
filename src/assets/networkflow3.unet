@@ -1,0 +1,2183 @@
+{
+    "network": {
+        "name": "networkflow",
+        "nodes": [
+            {
+                "name": "Template spec",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Communications theory and network engineering",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "network diagrams",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Network Administration Software Interface",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Software engineering",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Graph Database Representation",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "entity-relationship (ER) diagrams",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "object-oriented class hierarchies",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "data flow diagrams",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "subroutine-call graphs",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "program nesting trees",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Business process management",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "matrix organizational charts",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "use-case diagrams",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "process flow charts",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Network Flows and Graph Traversing",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Flows and Potentials",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Flows and Capacity Constraints",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Transportation Problems",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Feasible and Maximal flows",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Traversing a Graph",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Coverings and Matchings",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Activity Schedules",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "PERT",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "CPM",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Construction",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Highway route planning",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Earthwork Planning",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Pier Construction Planning",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Utility Planning",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Sequencing and Line Balancing",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Sequencing",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Assembly Line Balancing",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Facility Design",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Block Plan Layout as planar graph",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Feasibility of a Facility Plan",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Golf Course Design",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Machinery Relocation",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Materials handling",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Electrical Energy",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Circuit Analysis and Design",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Printed Circuit",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Computer Utilities",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Television Relay Networks",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Electrical Power Grids",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Pipeline Flows",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Maximal flow through a pipeline",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Natural Gas Pipeline",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Transportation and Traffic",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Commuter Traffic",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Airline Scheduling",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Railroad Schedules",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Production Planning and Control",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Parts Breakdown",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Machining Process Optimazation",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Worker Assignment",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Machine Maintenance",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Decision Trees",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Organization",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Classification Structure in Military",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Manufacturing Organization Structure",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Operations Research",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Measurement of Complexity",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Minimal Distance",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Social Sciences and Psychology",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Social Networks",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Organization Structure",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Enumeration of Ways",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Consistency of Choice",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Urban Studies",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Physics",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Percolation Processes",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Structural Statistics",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Enumeration in Physics",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Distribution Problems",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Single-depot Vehicle Routing problems",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Angular Approaches to Vehicle Routing",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Internet access",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "world wide web navigation tools",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Real-time system modeling",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "petri nets",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "state transition diagrams",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Decision support systems",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "PERT charts",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "activity trees",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Artificial intelligence and knowledge representation",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "knowledge-representation (KR) diagrams",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "conceptual graphs",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Bayesian networks",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "concept charts",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "semantic networks",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "associative networks",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "frame-slot ontology",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "neural networks",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Logic programming",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "SLD-trees",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Medical science",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Heredity Diagrams",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "concept lattices",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "evolutionary trees for biology",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Chemistry",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "molecular drawings",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Genealogy",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Pedigree Charts",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Family Trees",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "gedcomA",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "gedcomB",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Engineering",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Technical specs",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Release notes",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Bug tracker",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Design",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Project plan",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Critique",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Accessibility",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Product",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Typical user",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Story map",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Roadmap",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Marketing",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Product launch",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Video production",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Sales",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "Pipeline",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "Demo",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "discrete mathematics",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "topological graph theory",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "geometric graph theory",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "order theory",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "combinatorics",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "algorithmics",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "graph algorithms",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "data structures",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "computational geometry",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "human-computer interaction",
+                "nprops": [
+                    {
+                        "nflow": true
+                    }
+                ]
+            },
+            {
+                "name": "visual languages",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "graphical user interfaces",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            },
+            {
+                "name": "software visualization",
+                "nprops": [
+                    {
+                        "nflow": false
+                    }
+                ]
+            }
+        ],
+        "links": [
+            {
+                "leftnode": "Template spec",
+                "rightnode": "Template spec",
+                "name": "Template spec-Template spec",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Communications theory and network engineering",
+                "rightnode": "Network Administration Software Interface",
+                "name": "Communications theory and network engineering-Network Administration Software Interface",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Software engineering",
+                "rightnode": "Graph Database Representation",
+                "name": "Software engineering-Graph Database Representation",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Software engineering",
+                "rightnode": "entity-relationship (ER) diagrams",
+                "name": "Software engineering-entity-relationship (ER) diagrams",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "",
+                "rightnode": "object-oriented class hierarchies",
+                "name": "-object-oriented class hierarchies",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Software engineering",
+                "rightnode": "data flow diagrams",
+                "name": "Software engineering-data flow diagrams",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Software engineering",
+                "rightnode": "subroutine-call graphs",
+                "name": "Software engineering-subroutine-call graphs",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Software engineering",
+                "rightnode": "program nesting trees",
+                "name": "Software engineering-program nesting trees",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Business process management",
+                "rightnode": "matrix organizational charts",
+                "name": "Business process management-matrix organizational charts",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Business process management",
+                "rightnode": "use-case diagrams",
+                "name": "Business process management-use-case diagrams",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Business process management",
+                "rightnode": "process flow charts",
+                "name": "Business process management-process flow charts",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Network Flows and Graph Traversing",
+                "rightnode": "Flows and Potentials",
+                "name": "Network Flows and Graph Traversing-Flows and Potentials",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Network Flows and Graph Traversing",
+                "rightnode": "Flows and Capacity Constraints",
+                "name": "Network Flows and Graph Traversing-Flows and Capacity Constraints",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Network Flows and Graph Traversing",
+                "rightnode": "Transportation Problems",
+                "name": "Network Flows and Graph Traversing-Transportation Problems",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Network Flows and Graph Traversing",
+                "rightnode": "Feasible and Maximal flows",
+                "name": "Network Flows and Graph Traversing-Feasible and Maximal flows",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Network Flows and Graph Traversing",
+                "rightnode": "Traversing a Graph",
+                "name": "Network Flows and Graph Traversing-Traversing a Graph",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Network Flows and Graph Traversing",
+                "rightnode": "Coverings and Matchings",
+                "name": "Network Flows and Graph Traversing-Coverings and Matchings",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Activity Schedules",
+                "rightnode": "PERT",
+                "name": "Activity Schedules-PERT",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Activity Schedules",
+                "rightnode": "CPM",
+                "name": "Activity Schedules-CPM",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Construction",
+                "rightnode": "Highway route planning",
+                "name": "Construction-Highway route planning",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Construction",
+                "rightnode": "Earthwork Planning",
+                "name": "Construction-Earthwork Planning",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Construction",
+                "rightnode": "Pier Construction Planning",
+                "name": "Construction-Pier Construction Planning",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Construction",
+                "rightnode": "Utility Planning",
+                "name": "Construction-Utility Planning",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Sequencing and Line Balancing",
+                "rightnode": "Sequencing",
+                "name": "Sequencing and Line Balancing-Sequencing",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Sequencing and Line Balancing",
+                "rightnode": "Assembly Line Balancing",
+                "name": "Sequencing and Line Balancing-Assembly Line Balancing",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Facility Design",
+                "rightnode": "Block Plan Layout as planar graph",
+                "name": "Facility Design-Block Plan Layout as planar graph",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Facility Design",
+                "rightnode": "Feasibility of a Facility Plan",
+                "name": "Facility Design-Feasibility of a Facility Plan",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Facility Design",
+                "rightnode": "Golf Course Design",
+                "name": "Facility Design-Golf Course Design",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Facility Design",
+                "rightnode": "Machinery Relocation",
+                "name": "Facility Design-Machinery Relocation",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Facility Design",
+                "rightnode": "Materials handling",
+                "name": "Facility Design-Materials handling",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Electrical Energy",
+                "rightnode": "Circuit Analysis and Design",
+                "name": "Electrical Energy-Circuit Analysis and Design",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Electrical Energy",
+                "rightnode": "Printed Circuit",
+                "name": "Electrical Energy-Printed Circuit",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Electrical Energy",
+                "rightnode": "Computer Utilities",
+                "name": "Electrical Energy-Computer Utilities",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Electrical Energy",
+                "rightnode": "Television Relay Networks",
+                "name": "Electrical Energy-Television Relay Networks",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Electrical Energy",
+                "rightnode": "Electrical Power Grids",
+                "name": "Electrical Energy-Electrical Power Grids",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Pipeline Flows",
+                "rightnode": "Maximal flow through a pipeline",
+                "name": "Pipeline Flows-Maximal flow through a pipeline",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Pipeline Flows",
+                "rightnode": "Natural Gas Pipeline",
+                "name": "Pipeline Flows-Natural Gas Pipeline",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Transportation and Traffic",
+                "rightnode": "Commuter Traffic",
+                "name": "Transportation and Traffic-Commuter Traffic",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Transportation and Traffic",
+                "rightnode": "Airline Scheduling",
+                "name": "Transportation and Traffic-Airline Scheduling",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Transportation and Traffic",
+                "rightnode": "Railroad Schedules",
+                "name": "Transportation and Traffic-Railroad Schedules",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Production Planning and Control",
+                "rightnode": "Parts Breakdown",
+                "name": "Production Planning and Control-Parts Breakdown",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Production Planning and Control",
+                "rightnode": "Machining Process Optimazation",
+                "name": "Production Planning and Control-Machining Process Optimazation",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Production Planning and Control",
+                "rightnode": "Worker Assignment",
+                "name": "Production Planning and Control-Worker Assignment",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Production Planning and Control",
+                "rightnode": "Machine Maintenance",
+                "name": "Production Planning and Control-Machine Maintenance",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Production Planning and Control",
+                "rightnode": "Decision Trees",
+                "name": "Production Planning and Control-Decision Trees",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Organization",
+                "rightnode": "Classification Structure in Military",
+                "name": "Organization-Classification Structure in Military",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Organization",
+                "rightnode": "Manufacturing Organization Structure",
+                "name": "Organization-Manufacturing Organization Structure",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Operations Research",
+                "rightnode": "Measurement of Complexity",
+                "name": "Operations Research-Measurement of Complexity",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Operations Research",
+                "rightnode": "Minimal Distance",
+                "name": "Operations Research-Minimal Distance",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Social Sciences and Psychology",
+                "rightnode": "Social Networks",
+                "name": "Social Sciences and Psychology-Social Networks",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Social Sciences and Psychology",
+                "rightnode": "Organization Structure",
+                "name": "Social Sciences and Psychology-Organization Structure",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Social Sciences and Psychology",
+                "rightnode": "Enumeration of Ways",
+                "name": "Social Sciences and Psychology-Enumeration of Ways",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Social Sciences and Psychology",
+                "rightnode": "Consistency of Choice",
+                "name": "Social Sciences and Psychology-Consistency of Choice",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Social Sciences and Psychology",
+                "rightnode": "Urban Studies",
+                "name": "Social Sciences and Psychology-Urban Studies",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Physics",
+                "rightnode": "Percolation Processes",
+                "name": "Physics-Percolation Processes",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Physics",
+                "rightnode": "Structural Statistics",
+                "name": "Physics-Structural Statistics",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Physics",
+                "rightnode": "Enumeration in Physics",
+                "name": "Physics-Enumeration in Physics",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Distribution Problems",
+                "rightnode": "Single-depot Vehicle Routing problems",
+                "name": "Distribution Problems-Single-depot Vehicle Routing problems",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Distribution Problems",
+                "rightnode": "Angular Approaches to Vehicle Routing",
+                "name": "Distribution Problems-Angular Approaches to Vehicle Routing",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Internet access",
+                "rightnode": "world wide web navigation tools",
+                "name": "Internet access-world wide web navigation tools",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Real-time system modeling",
+                "rightnode": "petri nets",
+                "name": "Real-time system modeling-petri nets",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Real-time system modeling",
+                "rightnode": "state transition diagrams",
+                "name": "Real-time system modeling-state transition diagrams",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Decision support systems",
+                "rightnode": "PERT charts",
+                "name": "Decision support systems-PERT charts",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Decision support systems",
+                "rightnode": "activity trees",
+                "name": "Decision support systems-activity trees",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Artificial intelligence and knowledge representation",
+                "rightnode": "knowledge-representation (KR) diagrams",
+                "name": "Artificial intelligence and knowledge representation-knowledge-representation (KR) diagrams",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Artificial intelligence and knowledge representation",
+                "rightnode": "conceptual graphs",
+                "name": "Artificial intelligence and knowledge representation-conceptual graphs",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Artificial intelligence and knowledge representation",
+                "rightnode": "Bayesian networks",
+                "name": "Artificial intelligence and knowledge representation-Bayesian networks",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Artificial intelligence and knowledge representation",
+                "rightnode": "concept charts",
+                "name": "Artificial intelligence and knowledge representation-concept charts",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Artificial intelligence and knowledge representation",
+                "rightnode": "semantic networks",
+                "name": "Artificial intelligence and knowledge representation-semantic networks",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Artificial intelligence and knowledge representation",
+                "rightnode": "associative networks",
+                "name": "Artificial intelligence and knowledge representation-associative networks",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Artificial intelligence and knowledge representation",
+                "rightnode": "frame-slot ontology",
+                "name": "Artificial intelligence and knowledge representation-frame-slot ontology",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Artificial intelligence and knowledge representation",
+                "rightnode": "neural networks",
+                "name": "Artificial intelligence and knowledge representation-neural networks",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Logic programming",
+                "rightnode": "SLD-trees",
+                "name": "Logic programming-SLD-trees",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Medical science",
+                "rightnode": "Heredity Diagrams",
+                "name": "Medical science-Heredity Diagrams",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Medical science",
+                "rightnode": "concept lattices",
+                "name": "Medical science-concept lattices",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Medical science",
+                "rightnode": "evolutionary trees for biology",
+                "name": "Medical science-evolutionary trees for biology",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Chemistry",
+                "rightnode": "molecular drawings",
+                "name": "Chemistry-molecular drawings",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genealogy",
+                "rightnode": "Pedigree Charts",
+                "name": "Genealogy-Pedigree Charts",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genealogy",
+                "rightnode": "Family Trees",
+                "name": "Genealogy-Family Trees",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genealogy",
+                "rightnode": "Heredity Diagrams",
+                "name": "Genealogy-Heredity Diagrams",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genealogy",
+                "rightnode": "new flow template file",
+                "name": "Genealogy-new flow template file",
+                "lprops": [
+                    {
+                        "tempSpec": true
+                    }
+                ]
+            },
+            {
+                "leftnode": "Genealogy",
+                "rightnode": "AreaBioinformatics",
+                "name": "Genealogy-AreaBioinformatics",
+                "lprops": [
+                    {
+                        "tempSpec": true
+                    }
+                ]
+            },
+            {
+                "leftnode": "Family Trees",
+                "rightnode": "gedcomA",
+                "name": "Family Trees-gedcomA",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Family Trees",
+                "rightnode": "gedcomB",
+                "name": "Family Trees-gedcomB",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Engineering",
+                "rightnode": "Technical specs",
+                "name": "Engineering-Technical specs",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Engineering",
+                "rightnode": "Release notes",
+                "name": "Engineering-Release notes",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Engineering",
+                "rightnode": "Bug tracker",
+                "name": "Engineering-Bug tracker",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Design",
+                "rightnode": "Project plan",
+                "name": "Design-Project plan",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Design",
+                "rightnode": "Critique",
+                "name": "Design-Critique",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Design",
+                "rightnode": "Accessibility",
+                "name": "Design-Accessibility",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Product",
+                "rightnode": "Typical user",
+                "name": "Product-Typical user",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Product",
+                "rightnode": "Story map",
+                "name": "Product-Story map",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Product",
+                "rightnode": "Roadmap",
+                "name": "Product-Roadmap",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Marketing",
+                "rightnode": "Product launch",
+                "name": "Marketing-Product launch",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Marketing",
+                "rightnode": "Video production",
+                "name": "Marketing-Video production",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Sales",
+                "rightnode": "Pipeline",
+                "name": "Sales-Pipeline",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "Sales",
+                "rightnode": "Demo",
+                "name": "Sales-Demo",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "discrete mathematics",
+                "rightnode": "topological graph theory",
+                "name": "discrete mathematics-topological graph theory",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "discrete mathematics",
+                "rightnode": "geometric graph theory",
+                "name": "discrete mathematics-geometric graph theory",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "discrete mathematics",
+                "rightnode": "order theory",
+                "name": "discrete mathematics-order theory",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "discrete mathematics",
+                "rightnode": "combinatorics",
+                "name": "discrete mathematics-combinatorics",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "algorithmics",
+                "rightnode": "graph algorithms",
+                "name": "algorithmics-graph algorithms",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "algorithmics",
+                "rightnode": "data structures",
+                "name": "algorithmics-data structures",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "algorithmics",
+                "rightnode": "computational geometry",
+                "name": "algorithmics-computational geometry",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "human-computer interaction",
+                "rightnode": "visual languages",
+                "name": "human-computer interaction-visual languages",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "human-computer interaction",
+                "rightnode": "graphical user interfaces",
+                "name": "human-computer interaction-graphical user interfaces",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            },
+            {
+                "leftnode": "human-computer interaction",
+                "rightnode": "software visualization",
+                "name": "human-computer interaction-software visualization",
+                "lprops": [
+                    {
+                        "tempSpec": false
+                    }
+                ]
+            }
+        ]
+    }
+}

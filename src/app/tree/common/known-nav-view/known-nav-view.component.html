@@ -1,0 +1,59 @@
+<!-- Network Flow or Area -->
+<div class="col4">
+    <div style="padding: 10px;" *ngIf="networkFlow?.length > 0">
+        <span style="margin-left: 10px;" class="mr10">Area: </span>
+        <!-- <select class="customSelect yellowBG" name="networkFlow" >
+            <option value="">Select Option</option>
+            <option value="{{item.name}}" *ngFor="let item of networkFlowData">{{item.name}}</option>
+        </select> -->
+        <input type="text" readonly class="customForm yellowBG" [(ngModel)]="networkFlow">
+    </div>
+</div>
+<!-- Line Spec -->
+<div class="col4" *ngIf="lineSpec?.length > 0">
+    <div style="padding: 10px;">
+        <span style="margin-left: 10px;" class="mr10">LineSpec: </span>
+        <input type="text" readonly class="customForm yellowBG" [(ngModel)]="lineSpec">
+    </div>
+</div>
+<!-- Template Spec -->
+<div class="col4" *ngIf="tempSpec?.length > 0">
+    <div style="padding: 10px;">
+        <span style="margin-left: 10px;" class="mr10">Template Spec: </span>
+        <input type="text" readonly class="customForm yellowBG" [(ngModel)]="tempSpec">
+    </div>
+</div>
+
+<!-- Nodes -->
+<div class="templateNames" *ngFor="let node of nodesData; let index2 = index;">
+    <div style="margin-left: 20px; margin-top: 10px;">
+        <div class="mbox dot-container">
+            <div class="menuBox">
+                <span class="dot-container point"><i class="multipleDots fa-solid fa-bars"></i></span>
+            </div>
+            <div>
+                <i class="fa-solid fa-circle dot"></i>
+                <span style="margin-right: 10px;">{{ node.name }}</span>
+                <i *ngIf="node?.nprops?.length || node?.link?.length" class="fa-solid fa-caret-down downArrow point"
+                    [ngClass]="{'rotateUp':node.showNpropsList,'rotateDown':!node.showNpropsList}"
+                    (click)="toggleNpropsList(node)"></i>
+                <div class="npropsList" *ngIf="node.showNpropsList">
+                    <table style="margin-left: 30px;" *ngIf="node?.nprops?.length">
+                        <tr>nprops :</tr>
+                        <tr *ngFor="let data of node.nprops">
+                            <td>{{ getItemKeyValue(data)[0].key }}</td>:
+                            <td>{{ getItemKeyValue(data)[0].value }}</td>
+                        </tr>
+                    </table>
+                    <table style="margin-left: 30px;" *ngIf="node?.link?.length">
+                        <tr>Links :</tr>
+                        <tr *ngFor="let data2 of node.link">
+                            <td>{{data2.from}} {{data2.arrow}} {{data2.to}}</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- <div class="center"><button class="addFirstLayerBtn greenBG" (click)="addNode()">Add Node</button></div> -->

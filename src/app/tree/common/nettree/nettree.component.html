@@ -1,0 +1,131 @@
+<div class="custom-container">
+    <div class="class1">
+        <div class="divClass2">
+            <!-- <div class="cross" (click)="closeNettreeFile();"><i class="fa-solid fa-xmark"></i></div> -->
+            <p class="text-center heading1" style="padding-top: 5px;">{{networkName}} Network File</p>
+        </div>
+        <div [ngClass]="{'marginTopBtm':!networkName?.length}">
+            <!-- Network Name:  -->
+            <div class="col4 pinkBG" *ngIf="networkName?.length">
+                <div style="padding: 10px;">
+                    <label style="margin-right: 5px;">Network Name: </label>
+                    <input type="text" class="customForm" readonly value="{{networkName}}">
+                </div>
+            </div>
+
+            <!-- Network Flow or Area -->
+            <div class="col4 pinkBG" *ngIf="networkFlow?.length">
+                <div style="padding: 10px;">
+                    <span style="margin-left: 10px;" class="mr10">Area: </span>
+                    <input type="text" class="customForm" readonly value="{{networkFlow}}">
+                </div>
+            </div>
+
+            <!-- Template Spec -->
+            <div class="col4 pinkBG" *ngIf="tempSpec?.length">
+                <div style="padding: 10px;">
+                    <span style="margin-left: 10px;" class="mr10">Template Spec: </span>
+                    <input type="text" class="customForm" readonly value="{{tempSpec}}">
+                </div>
+            </div>
+            <div class="col4 pinkBG" *ngIf="json?.network?.netprops?.length">
+                <div style="margin: 0px 0px 10px 10px;" *ngFor="let netprop of json?.network?.netprops">
+                    <input type="text" style="margin-right: 10px;" class="customForm2"
+                        value="{{getItemKeyValue(netprop)[0].key}}" readOnly />
+                    <input type="text" class="customForm2" value="{{getItemKeyValue(netprop)[0].value}}" readOnly />
+                </div>
+            </div>
+            <!-- Nodes: -->
+            <div class="col4 greenBG" *ngIf="json?.network?.nodes?.length">
+                <div style="padding: 10px;">
+                    <label style="margin-right: 5px;">Nodes: </label>
+                </div>
+            </div>
+            <div>
+                <div class="col4 greenBG" *ngIf="json?.network?.nodes?.length">
+                    <div style="margin: 10px 0px 10px 10px;" *ngFor="let node of json?.network?.nodes">
+                        <input type="text" readonly style="margin-right: 10px;" class="customForm2"
+                            value="{{node.name}}" />
+                        <div style="margin: 10px 0px 10px 10px;" *ngFor="let item of node.nprops; let index = index;">
+                            <input type="text" style="margin-right: 10px;" class="customForm2" readonly
+                                value="{{getItemKeyValue(item)[0].key}}" />
+                            <input type="text" style="margin-right: 10px;" class="customForm2" readonly
+                                value="{{getItemKeyValue(item)[0].value}}" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Links: -->
+            <div class="col4 blueBG" *ngIf="oldlinks?.length">
+                <div style="padding: 10px;">
+                    <label style="margin-right: 9px;">Links: </label>
+                </div>
+            </div>
+            <div class="col4 blueBG" *ngIf="oldlinks?.length">
+                <div style="margin: 10px 0px 10px 10px;" *ngFor="let link of oldlinks">
+                    <span class="c1">
+                        <span class="mr10 mb10">
+                            <span class="left">Left: </span>
+                            <input type="text" readonly style="margin-right: 10px;" class="customForm2 blueBG"
+                                value="{{link.leftnode}}" />
+                        </span>
+
+                        <span class="mr10 mb10">
+                            <span class="right">Right: </span>
+                            <input type="text" readonly style="margin-right: 10px;" class="customForm2 blueBG"
+                                value="{{link.rightnode}}" />
+                        </span>
+                    </span>
+
+                    <span class="c2">
+                        <span class="mr10 mb10">
+                            <span class="name">Name: </span>
+                            <input type="text" class="customForm2 blueBG" readonly value="{{link.name}}" />
+                        </span>
+                    </span>
+
+                    <div style="margin: 10px 0px 10px 10px;" *ngFor="let lprops of link.lprops">
+                        <input type="text" style="margin-right: 10px;" class="customForm2 yellowBG" readonly
+                            value="{{getItemKeyValue(lprops)[0].key}}" />
+                        <input type="text" style="margin-right: 10px;" class="customForm2 yellowBG" readonly
+                            value="{{getItemKeyValue(lprops)[0].value}}" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- knownNav -->
+    <div *ngIf="currentUrl == '/nettree'" class="class1" [ngClass]="{'hide': showKnownNav == false}">
+        <div class="divClass1">
+            <div class="cross" (click)="closeKnownNav();"><i class="fa-solid fa-xmark"></i></div>
+            <p class="text-center heading1" style="padding-top: 5px;">{{networkName}} KnownNav</p>
+        </div>
+        <div style="margin-top: 25px; margin-bottom: 25px;">
+            <app-known-nav-view></app-known-nav-view>
+        </div>
+    </div>
+
+    <!-- unet or json -->
+    <div *ngIf="currentUrl == '/nettree'" class="class1" [ngClass]="{'hide': showUnet == false}">
+        <div class="divClass1">
+            <div class="cross" (click)="closeUnet();"><i class="fa-solid fa-xmark"></i></div>
+            <p class="text-center heading1" style="padding-top: 5px;">{{networkName}} .unet </p>
+        </div>
+        <div style="margin-top: 25px; margin-bottom: 25px;">
+            <app-unet-view></app-unet-view>
+        </div>
+    </div>
+
+    <!-- Mermaid -->
+    <div *ngIf="currentUrl == '/nettree'" class="class1" [ngClass]="{'hide': showMermaid == false}">
+        <div class="divClass1">
+            <div class="cross" (click)="closeMermaid();"><i class="fa-solid fa-xmark"></i></div>
+            <p class="text-center heading1" style="padding-top: 5px;">{{networkName}} Drawn Network </p>
+        </div>
+        <div style="margin-top: 25px; margin-bottom: 25px;text-align: center;">
+            <app-mermaid-view></app-mermaid-view>
+        </div>
+    </div>
+
+</div>

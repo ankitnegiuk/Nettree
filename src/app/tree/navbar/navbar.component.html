@@ -1,0 +1,201 @@
+<div class="nav">
+    <input type="checkbox" id="nav-check">
+    <div class="nav-header">
+        <a style="text-decoration: none;" class="nav-title">
+
+        </a>
+    </div>
+    <div class="nav-btn" (click)="closeNav()">
+        <label for="nav-check">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </div>
+
+    <div class="nav-links" [style.height]="showNavLinks ? '0px' : 'calc(100vh - 50px)'">
+        <!-- <a routerLinkActive="active" routerLink="/home" (click)="closeNav()">Home</a> -->
+
+        <!-- NetTree™  -->
+        <a href="http://nettree.us/" target="_blank" class="point">NetTree™</a>
+
+        <!-- Source -->
+        <a [matMenuTriggerFor]="nettreeOptions">Source <i class="fa-solid fa-caret-down"></i></a>
+
+        <!-- Source -> options -->
+        <mat-menu #nettreeOptions="matMenu">
+            <!-- <a *ngIf="currentUrl != '/createJson'" routerLink="/createJson"
+                (click)="closeNav();setCurrentUrl('/createJson');" mat-menu-item>New</a>
+            <a *ngIf="currentUrl == '/createJson'" (click)="downloadUnet();" mat-menu-item>Download
+                .unet</a>
+            <a mat-menu-item routerLink="/newNettree" (click)="setCurrentUrl('/newNettree');">New Nettree</a> 
+            <a mat-menu-item routerLink="/knowNav" (click)="setCurrentUrl('/knowNav');">KnowNav</a> -->
+            <a mat-menu-item [matMenuTriggerFor]="newOptions">New</a>
+            <a mat-menu-item [matMenuTriggerFor]="exampleOptions">Examples</a>
+            <a mat-menu-item [matMenuTriggerFor]="propertiesOptions">Properties</a>
+            <button mat-menu-item [matMenuTriggerFor]="openOptions">Open</button>
+            <button class="greyOut" mat-menu-item>Save</button>
+            <button class="greyOut" mat-menu-item>SaveAs</button>
+            <button class="greyOut" mat-menu-item>Export</button>
+            <button mat-menu-item [matMenuTriggerFor]="assetsOptions">Assets</button>
+        </mat-menu>
+
+        <!-- new -> options -->
+        <mat-menu #newOptions="matMenu">
+            <a mat-menu-item routerLink="/newNettree" (click)="setCurrentUrl('/newNettree');">Nettree</a>
+            <a mat-menu-item routerLink="/knowNav" (click)="setCurrentUrl('/knowNav');">Structure</a>
+            <a *ngIf="currentUrl != '/createJson'" routerLink="/createJson"
+                (click)="closeNav();setCurrentUrl('/createJson');" mat-menu-item>Network File</a>
+            <a *ngIf="currentUrl == '/createJson'" (click)="downloadUnet();" mat-menu-item>Download
+                Network File</a>
+        </mat-menu>
+
+        <!-- Example -> options -->
+        <mat-menu #exampleOptions="matMenu">
+            <button *ngFor="let example of examplesListData?.network?.nodes" mat-menu-item
+                (click)="openExample(example.name)">{{example.name}}</button>
+        </mat-menu>
+
+        <!-- Properties -> options -->
+        <mat-menu #propertiesOptions="matMenu">
+            <button mat-menu-item *ngFor="let item of currentUnetnProps"
+                (click)="sendDefaultViewToNewNettree(getItemKeyValue(item)[0].key,getItemKeyValue(item)[0].value)">{{getItemKeyValue(item)[0].key}}
+                :
+                {{getItemKeyValue(item)[0].value}} <i
+                    *ngIf="currentUrl == '/newNettree' && getItemKeyValue(item)[0].key != 'tempSpec' && getItemKeyValue(item)[0].key != 'networkFlow' && getItemKeyValue(item)[0].key != 'Default Alternate View'"
+                    title="Delete Property" style="margin-right: 10px;" class="fa-solid fa-trash"
+                    (click)="editProperty(item,'delete')"></i><i
+                    *ngIf="currentUrl == '/newNettree' && getItemKeyValue(item)[0].key != 'tempSpec' && getItemKeyValue(item)[0].key != 'networkFlow' && getItemKeyValue(item)[0].key != 'Default Alternate View'"
+                    class="fa-solid fa-pen-to-square" title="Edit Property"
+                    (click)="editProperty(item,'edit')"></i></button>
+            <div *ngIf="currentUrl == '/newNettree'" style="text-align: center;">
+                <button style="margin-top: 7px;" class="customBtn greenBG" (click)="editProperty('','add')">Add
+                    Property</button>
+            </div>
+        </mat-menu>
+
+        <!-- Source -> Open options -->
+        <mat-menu #openOptions="matMenu">
+            <button mat-menu-item (click)="openFileInput()">File</button>
+            <input type="file" #fileInput style="display: none;" (change)="addJson($event)">
+            <button class="greyOut" mat-menu-item>Database</button>
+            <button class="greyOut" mat-menu-item>Recents</button>
+        </mat-menu>
+
+        <!-- Assets -> options -->
+        <mat-menu #assetsOptions="matMenu">
+            <button *ngFor="let file of assetsFileList?.network?.nodes" mat-menu-item
+                (click)="openAssetsFile(file.name)">{{file.name}}</button>
+        </mat-menu>
+
+        <!-- edit -->
+        <a [matMenuTriggerFor]="editOptions">Edit <i class="fa-solid fa-caret-down"></i></a>
+
+        <mat-menu #editOptions="matMenu">
+            <button class="greyOut" mat-menu-item>Cut</button>
+            <button class="greyOut" mat-menu-item>Copy</button>
+            <button class="greyOut" mat-menu-item>Paste</button>
+        </mat-menu>
+
+        <!-- View -->
+        <a [matMenuTriggerFor]="viewOptions">View <i class="fa-solid fa-caret-down"></i></a>
+        <mat-menu #viewOptions="matMenu">
+            <!-- <a mat-menu-item routerLink="/knowNav" (click)="setCurrentUrl('/knowNav');">KnowNav</a> -->
+            <a mat-menu-item (click)="showKnownNav();">KnowNav</a>
+            <button mat-menu-item (click)="showNettree()">NetTree</button>
+            <button mat-menu-item [matMenuTriggerFor]="drawnOptions">Drawn</button>
+            <button mat-menu-item (click)="showJson()">Create .unet</button>
+            <!-- <button mat-menu-item>data entry</button> -->
+        </mat-menu>
+
+        <!-- View -> Drawn options -->
+        <mat-menu #drawnOptions="matMenu">
+            <button class="greyOut" mat-menu-item>Graphviz</button>
+            <button class="greyOut" mat-menu-item>Cytoscape</button>
+            <button mat-menu-item (click)="showMermaid()">Mermaid</button>
+        </mat-menu>
+
+        <a *ngIf="currentUrl == '/home'">{{netData}}</a>
+        <a *ngIf="currentUrl == '/home'">{{nodeData}}</a>
+        <a *ngIf="currentUrl == '/home'">{{linkData}}</a>
+
+        <!-- only show when user is inside new neettree page -->
+        <!-- NetworkKnownAs -->
+        <a *ngIf="currentUrl == '/newNettree' && netNodeLinkKnownAs?.NetworkKnownAs"
+            [matMenuTriggerFor]="NetworkKnownAsOptions">{{netNodeLinkKnownAs?.NetworkKnownAs}}
+            <i class="fa-solid fa-caret-down"></i></a>
+        <!-- NodeKnownAs -->
+        <a *ngIf="currentUrl == '/newNettree' && netNodeLinkKnownAs?.NodeKnownAs"
+            [matMenuTriggerFor]="NodeKnownAsOptions">{{netNodeLinkKnownAs?.NodeKnownAs}}<i
+                class="fa-solid fa-caret-down"></i></a>
+        <!-- LinkKnownAs -->
+        <a *ngIf="currentUrl == '/newNettree' && netNodeLinkKnownAs?.LinkKnownAs"
+            [matMenuTriggerFor]="LinkKnownAsOptions">{{netNodeLinkKnownAs?.LinkKnownAs}} <i
+                class="fa-solid fa-caret-down"></i></a>
+
+        <!-- NetworkKnownAs options -->
+        <mat-menu #NetworkKnownAsOptions="matMenu">
+            <button mat-menu-item (click)="sendActionNettree('addNetwork')">Add Network</button>
+            <button mat-menu-item (click)="sendActionNettree('deleteNetwork')">Delete Network</button>
+            <button mat-menu-item (click)="sendActionNettree('editNetwork')">Edit Network</button>
+        </mat-menu>
+
+        <!-- NodeKnownAs options -->
+        <mat-menu #NodeKnownAsOptions="matMenu">
+            <button mat-menu-item (click)="sendActionNettree('addNode')">Add Node</button>
+            <button mat-menu-item (click)="sendActionNettree('deleteNode')">Delete Node</button>
+            <button mat-menu-item (click)="sendActionNettree('editNode')">Edit Node</button>
+        </mat-menu>
+
+        <!-- LinkKnownAs options -->
+        <mat-menu #LinkKnownAsOptions="matMenu">
+            <button mat-menu-item (click)="sendActionNettree('addLink')">Add Link</button>
+            <button mat-menu-item (click)="sendActionNettree('deleteLink')">Delete Link</button>
+            <button mat-menu-item (click)="sendActionNettree('editLink')">Edit Link</button>
+        </mat-menu>
+
+        <!-- Options -->
+        <a [matMenuTriggerFor]="optionOptions">Options <i class="fa-solid fa-caret-down"></i></a>
+
+        <mat-menu #optionOptions="matMenu">
+            <button mat-menu-item [matMenuTriggerFor]="templateOptions">Templete</button>
+            <button class="greyOut" mat-menu-item>Analysis</button>
+            <button class="greyOut" mat-menu-item>Route problems</button>
+        </mat-menu>
+
+        <mat-menu #templateOptions="matMenu">
+            <div *ngIf="networkFlowData?.length">
+                <ng-container *ngFor="let item of networkFlowData">
+                    <button mat-menu-item [matMenuTriggerFor]="subOptions" *ngIf="item?.options?.length > 0">
+                        {{ item.name }}
+                    </button>
+                    <button mat-menu-item *ngIf="item?.options?.length == 0">
+                        {{ item.name }}
+                    </button>
+
+                    <!-- sub options -->
+                    <mat-menu #subOptions="matMenu">
+                        <div *ngIf="item.options && item.options.length > 0">
+                            <button mat-menu-item *ngFor="let subItem of item.options" (click)="sendTemplate(subItem)">
+                                {{ subItem }}
+                            </button>
+                        </div>
+                    </mat-menu>
+                </ng-container>
+            </div>
+        </mat-menu>
+
+        <!-- Help -->
+        <a [matMenuTriggerFor]="helpOptions">Help <i class="fa-solid fa-caret-down"></i></a>
+
+        <mat-menu #helpOptions="matMenu">
+            <button [matMenuTriggerFor]="versionOptions" mat-menu-item>About</button>
+        </mat-menu>
+
+        <!-- version when the code is updated in live server -->
+        <mat-menu #versionOptions="matMenu">
+            <button mat-menu-item>version: 202312061830</button>
+        </mat-menu>
+
+    </div>
+</div>

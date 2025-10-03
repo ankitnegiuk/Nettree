@@ -1,0 +1,111 @@
+{
+    "network": {
+        "nodes": [
+            {
+                "name": "examplesList",
+                "nprops": [
+                    {
+                        "link": "assets/examplesList.unet"
+                    }
+                ]
+            },
+            {
+                "name": "gedcomA",
+                "nprops": [
+                    {
+                        "link": "assets/gedcomA.json"
+                    }
+                ]
+            },
+            {
+                "name": "gedcomB",
+                "nprops": [
+                    {
+                        "link": "assets/gedcomB.json"
+                    }
+                ]
+            },
+            {
+                "name": "Area",
+                "nprops": [
+                    {
+                        "link": "assets/networkflow.unet"
+                    }
+                ]
+            },
+            {
+                "name": "carboncycle",
+                "nprops": [
+                    {
+                        "link": "assets/examples/carboncycle.json"
+                    }
+                ]
+            },
+            {
+                "name": "socialnet",
+                "nprops": [
+                    {
+                        "link": "assets/examples/socialnet.json"
+                    }
+                ]
+            },
+            {
+                "name": "nettree",
+                "nprops": [
+                    {
+                        "link": "assets/examples/nettree.json"
+                    }
+                ]
+            },
+            {
+                "name": "rete",
+                "nprops": [
+                    {
+                        "link": "assets/examples/rete.json"
+                    }
+                ]
+            },
+            {
+                "name": "kennedyfamily",
+                "nprops": [
+                    {
+                        "link": "assets/examples/kennedyfamily.json"
+                    }
+                ]
+            },
+            {
+                "name": "AreaBioinformatics",
+                "nprops": [
+                    {
+                        "link": "assets/templates/AreaBioinformatics.unet"
+                    }
+                ]
+            },
+            {
+                "name": "new flow template file",
+                "nprops": [
+                    {
+                        "link": "assets/templates/new flow template file.unet"
+                    }
+                ]
+            },
+            {
+                "name": "AreaList",
+                "nprops": [
+                    {
+                        "link": "assets/AreaList.unet"
+                    }
+                ]
+            },
+            {
+                "name": "linespecList",
+                "nprops": [
+                    {
+                        "link": "assets/linespecList.unet"
+                    }
+                ]
+            }
+        ],
+        "name": "assets files"
+    }
+}

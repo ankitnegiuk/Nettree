@@ -1,0 +1,47 @@
+{
+    "network": {
+        "name": "examples",
+        "nodes": [
+            {
+                "name": "Carbon Cycle",
+                "nprops": [
+                    {
+                        "link": "assets/examples/carboncycle.json"
+                    }
+                ]
+            },
+            {
+                "name": "Socialnet",
+                "nprops": [
+                    {
+                        "link": "assets/examples/socialnet.json"
+                    }
+                ]
+            },
+            {
+                "name": "Net Tree",
+                "nprops": [
+                    {
+                        "link": "assets/examples/nettree.json"
+                    }
+                ]
+            },
+            {
+                "name": "rete",
+                "nprops": [
+                    {
+                        "link": "assets/examples/rete.json"
+                    }
+                ]
+            },
+            {
+                "name": "Kennedy Family",
+                "nprops": [
+                    {
+                        "link": "assets/examples/kennedyfamily.json"
+                    }
+                ]
+            }
+        ]
+    }
+}

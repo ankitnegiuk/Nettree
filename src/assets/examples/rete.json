@@ -1,0 +1,581 @@
+{
+  "network": {
+    "name": "unet file",
+    "netprops": [
+      {
+        "NetworkKnownAs": "Network",
+        "NodeKnownAs": "Node",
+        "LinkKnownAs": "Link",
+        "version": "20200820 1200.",
+        "Place": "Holder"
+      },
+      {
+        "networkFlow": ""
+      }
+    ],
+    "nodes": [
+      {
+        "name": "Agenda",
+        "nprops": [
+          {
+            "shape": "square",
+            "Name": "Agenda",
+            "color": "lemonchiffon2"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryA",
+        "nprops": [
+          {
+            "Name": "AlphaMemoryA",
+            "color": "yellow"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryB",
+        "nprops": [
+          {
+            "Name": "AlphaMemoryB",
+            "color": "yellow"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryC",
+        "nprops": [
+          {
+            "Name": "AlphaMemoryC",
+            "color": "yellow"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryD",
+        "nprops": [
+          {
+            "Name": "AlphaMemoryD",
+            "color": "yellow"
+          }
+        ]
+      },
+      {
+        "name": "BetaMemoryA",
+        "nprops": [
+          {
+            "Name": "BetaMemoryA",
+            "color": "violet"
+          }
+        ]
+      },
+      {
+        "name": "BetaMemoryB",
+        "nprops": [
+          {
+            "Name": "BetaMemoryB",
+            "color": "violet"
+          }
+        ]
+      },
+      {
+        "name": "ConflictResolution",
+        "nprops": [
+          {
+            "color": "turquoise",
+            "shape": "rectangle",
+            "Name": "ConflictResolution"
+          }
+        ]
+      },
+      {
+        "name": "DummyInputA",
+        "nprops": [
+          {
+            "decorate": "true",
+            "fontcolor": "purple",
+            "Name": "DummyInputA",
+            "color": "lightgrey"
+          }
+        ]
+      },
+      {
+        "name": "DummyInputB",
+        "nprops": [
+          {
+            "decorate": "true",
+            "fontcolor": "purple",
+            "Name": "DummyInputB",
+            "color": "lightgrey"
+          }
+        ]
+      },
+      {
+        "name": "Facts",
+        "nprops": [
+          {
+            "shape": "rectangle",
+            "Name": "Facts",
+            "color": "turquoise"
+          }
+        ]
+      },
+      {
+        "name": "JoinNodeA",
+        "nprops": [
+          {
+            "Name": "JoinNodeA",
+            "color": "green"
+          }
+        ]
+      },
+      {
+        "name": "JoinNodeB",
+        "nprops": [
+          {
+            "Name": "JoinNodeB",
+            "color": "green"
+          }
+        ]
+      },
+      {
+        "name": "JoinNodeC",
+        "nprops": [
+          {
+            "Name": "JoinNodeC",
+            "color": "green"
+          }
+        ]
+      },
+      {
+        "name": "JoinNodeD",
+        "nprops": [
+          {
+            "Name": "JoinNodeD",
+            "color": "green"
+          }
+        ]
+      },
+      {
+        "name": "RootNode",
+        "nprops": [
+          {
+            "Name": "RootNode",
+            "color": "lemonchiffon2"
+          }
+        ]
+      },
+      {
+        "name": "Rule1",
+        "nprops": [
+          {
+            "Name": "Rule1",
+            "color": "grey"
+          }
+        ]
+      },
+      {
+        "name": "Rule2",
+        "nprops": [
+          {
+            "Name": "Rule2",
+            "color": "grey"
+          }
+        ]
+      },
+      {
+        "name": "Rule3",
+        "nprops": [
+          {
+            "Name": "Rule3",
+            "color": "grey"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeA",
+        "nprops": [
+          {
+            "Name": "SelectNodeA",
+            "color": "lightblue"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeB",
+        "nprops": [
+          {
+            "Name": "SelectNodeB",
+            "color": "lightblue"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeC",
+        "nprops": [
+          {
+            "Name": "SelectNodeC",
+            "color": "lightblue"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeD",
+        "nprops": [
+          {
+            "Name": "SelectNodeD",
+            "color": "lightblue"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeE",
+        "nprops": [
+          {
+            "Name": "SelectNodeE",
+            "color": "lightblue"
+          }
+        ]
+      },
+      {
+        "name": "TypeNodeA",
+        "nprops": [
+          {
+            "Name": "TypeNodeA",
+            "color": "red"
+          }
+        ]
+      },
+      {
+        "name": "TypeNodeB",
+        "nprops": [
+          {
+            "Name": "TypeNodeB",
+            "color": "red"
+          }
+        ]
+      },
+      {
+        "name": "TypeNodeC",
+        "nprops": [
+          {
+            "Name": "TypeNodeC",
+            "color": "red"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "name": "Agenda-Facts",
+        "leftnode": "Agenda",
+        "rightnode": "Facts",
+        "lprops": [
+          {
+            "Name": "Agenda-Facts"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryA-Rule1",
+        "leftnode": "AlphaMemoryA",
+        "rightnode": "Rule1",
+        "lprops": [
+          {
+            "Name": "AlphaMemoryA-Rule1"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryB-JoinNodeA",
+        "leftnode": "AlphaMemoryB",
+        "rightnode": "JoinNodeA",
+        "lprops": [
+          {
+            "Name": "AlphaMemoryB-JoinNodeA"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryC-JoinNodeB",
+        "leftnode": "AlphaMemoryC",
+        "rightnode": "JoinNodeB",
+        "lprops": [
+          {
+            "Name": "AlphaMemoryC-JoinNodeB"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryD-JoinNodeC",
+        "leftnode": "AlphaMemoryD",
+        "rightnode": "JoinNodeC",
+        "lprops": [
+          {
+            "Name": "AlphaMemoryD-JoinNodeC"
+          }
+        ]
+      },
+      {
+        "name": "AlphaMemoryD-JoinNodeD",
+        "leftnode": "AlphaMemoryD",
+        "rightnode": "JoinNodeD",
+        "lprops": [
+          {
+            "Name": "AlphaMemoryD-JoinNodeD"
+          }
+        ]
+      },
+      {
+        "name": "BetaMemoryA-JoinNodeC",
+        "leftnode": "BetaMemoryA",
+        "rightnode": "JoinNodeC",
+        "lprops": [
+          {
+            "Name": "BetaMemoryA-JoinNodeC"
+          }
+        ]
+      },
+      {
+        "name": "BetaMemoryB-JoinNodeD",
+        "leftnode": "BetaMemoryB",
+        "rightnode": "JoinNodeD",
+        "lprops": [
+          {
+            "Name": "BetaMemoryB-JoinNodeD"
+          }
+        ]
+      },
+      {
+        "name": "ConflictResolution-Agenda",
+        "leftnode": "ConflictResolution",
+        "rightnode": "Agenda",
+        "lprops": [
+          {
+            "Name": "ConflictResolution-Agenda"
+          }
+        ]
+      },
+      {
+        "name": "DummyInputA-JoinNodeA",
+        "leftnode": "DummyInputA",
+        "rightnode": "JoinNodeA",
+        "lprops": [
+          {
+            "Name": "DummyInputA-JoinNodeA"
+          }
+        ]
+      },
+      {
+        "name": "DummyInputB-JoinNodeB",
+        "leftnode": "DummyInputB",
+        "rightnode": "JoinNodeB",
+        "lprops": [
+          {
+            "Name": "DummyInputB-JoinNodeB"
+          }
+        ]
+      },
+      {
+        "name": "Facts-RootNode",
+        "leftnode": "Facts",
+        "rightnode": "RootNode",
+        "lprops": [
+          {
+            "Name": "Facts-RootNode"
+          }
+        ]
+      },
+      {
+        "name": "JoinNodeA-BetaMemoryA",
+        "leftnode": "JoinNodeA",
+        "rightnode": "BetaMemoryA",
+        "lprops": [
+          {
+            "Name": "JoinNodeA-BetaMemoryA"
+          }
+        ]
+      },
+      {
+        "name": "JoinNodeB-BetaMemoryB",
+        "leftnode": "JoinNodeB",
+        "rightnode": "BetaMemoryB",
+        "lprops": [
+          {
+            "Name": "JoinNodeB-BetaMemoryB"
+          }
+        ]
+      },
+      {
+        "name": "JoinNodeC-Rule2",
+        "leftnode": "JoinNodeC",
+        "rightnode": "Rule2",
+        "lprops": [
+          {
+            "Name": "JoinNodeC-Rule2"
+          }
+        ]
+      },
+      {
+        "name": "JoinNodeD-Rule3",
+        "leftnode": "JoinNodeD",
+        "rightnode": "Rule3",
+        "lprops": [
+          {
+            "Name": "JoinNodeD-Rule3"
+          }
+        ]
+      },
+      {
+        "name": "RootNode-TypeNodeA",
+        "leftnode": "RootNode",
+        "rightnode": "TypeNodeA",
+        "lprops": [
+          {
+            "Name": "RootNode-TypeNodeA"
+          }
+        ]
+      },
+      {
+        "name": "RootNode-TypeNodeB",
+        "leftnode": "RootNode",
+        "rightnode": "TypeNodeB",
+        "lprops": [
+          {
+            "Name": "RootNode-TypeNodeB"
+          }
+        ]
+      },
+      {
+        "name": "RootNode-TypeNodeC",
+        "leftnode": "RootNode",
+        "rightnode": "TypeNodeC",
+        "lprops": [
+          {
+            "Name": "RootNode-TypeNodeC"
+          }
+        ]
+      },
+      {
+        "name": "Rule1-Agenda",
+        "leftnode": "Rule1",
+        "rightnode": "Agenda",
+        "lprops": [
+          {
+            "Name": "Rule1-Agenda"
+          }
+        ]
+      },
+      {
+        "name": "Rule2-Agenda",
+        "leftnode": "Rule2",
+        "rightnode": "Agenda",
+        "lprops": [
+          {
+            "Name": "Rule2-Agenda"
+          }
+        ]
+      },
+      {
+        "name": "Rule3-Agenda",
+        "leftnode": "Rule3",
+        "rightnode": "Agenda",
+        "lprops": [
+          {
+            "Name": "Rule3-Agenda"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeA-SelectNodeC",
+        "leftnode": "SelectNodeA",
+        "rightnode": "SelectNodeC",
+        "lprops": [
+          {
+            "Name": "SelectNodeA-SelectNodeC"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeB-AlphaMemoryA",
+        "leftnode": "SelectNodeB",
+        "rightnode": "AlphaMemoryA",
+        "lprops": [
+          {
+            "Name": "SelectNodeB-AlphaMemoryA"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeC-AlphaMemoryD",
+        "leftnode": "SelectNodeC",
+        "rightnode": "AlphaMemoryD",
+        "lprops": [
+          {
+            "Name": "SelectNodeC-AlphaMemoryD"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeD-AlphaMemoryC",
+        "leftnode": "SelectNodeD",
+        "rightnode": "AlphaMemoryC",
+        "lprops": [
+          {
+            "Name": "SelectNodeD-AlphaMemoryC"
+          }
+        ]
+      },
+      {
+        "name": "SelectNodeE-AlphaMemoryB",
+        "leftnode": "SelectNodeE",
+        "rightnode": "AlphaMemoryB",
+        "lprops": [
+          {
+            "Name": "SelectNodeE-AlphaMemoryB"
+          }
+        ]
+      },
+      {
+        "name": "TypeNodeA-SelectNodeA",
+        "leftnode": "TypeNodeA",
+        "rightnode": "SelectNodeA",
+        "lprops": [
+          {
+            "Name": "TypeNodeA-SelectNodeA"
+          }
+        ]
+      },
+      {
+        "name": "TypeNodeB-SelectNodeD",
+        "leftnode": "TypeNodeB",
+        "rightnode": "SelectNodeD",
+        "lprops": [
+          {
+            "Name": "TypeNodeB-SelectNodeD"
+          }
+        ]
+      },
+      {
+        "name": "TypeNodeB-SelectNodeE",
+        "leftnode": "TypeNodeB",
+        "rightnode": "SelectNodeE",
+        "lprops": [
+          {
+            "Name": "TypeNodeB-SelectNodeE"
+          }
+        ]
+      },
+      {
+        "name": "TypeNodeC-SelectNodeB",
+        "leftnode": "TypeNodeC",
+        "rightnode": "SelectNodeB",
+        "lprops": [
+          {
+            "Name": "TypeNodeC-SelectNodeB"
+          }
+        ]
+      }
+    ]
+  }
+}
